@@ -1,0 +1,14 @@
+# Environments
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Expensive artifacts — keep the directory, ignore the tensors
+results/*.pt
+
+# Caches
+.cache/
+*.egg-info/

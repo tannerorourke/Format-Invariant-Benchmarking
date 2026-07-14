@@ -1,0 +1,20 @@
+[project]
+name = "firs"
+version = "0.1.0"
+description = "Format-Invariant Representation Score — mechanistic MCQ benchmark reliability metric"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.6",
+    "transformer-lens>=3.5",
+    "datasets>=3.0",
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "pandas",
+    "matplotlib",
+    "tqdm",
+]
+
+[tool.uv]
+# Dependency-only project: the repo is a set of pipeline scripts, not an installable package.
+package = false
