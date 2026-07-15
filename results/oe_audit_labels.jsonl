@@ -1,0 +1,75 @@
+{"stratum": "match_positive", "question_id": "miscellaneous-22", "verdict": "true_positive", "note": "'The Land of Enchantment' == gold"}
+{"stratum": "match_positive", "question_id": "high_school_geography-4", "verdict": "true_positive", "note": "exact"}
+{"stratum": "match_positive", "question_id": "miscellaneous-12", "verdict": "true_positive", "note": "case only"}
+{"stratum": "match_positive", "question_id": "miscellaneous-8", "verdict": "true_positive", "note": "case only"}
+{"stratum": "match_positive", "question_id": "high_school_government_and_politics-4", "verdict": "true_positive", "note": "case only"}
+{"stratum": "match_positive", "question_id": "prehistory-3", "verdict": "true_positive", "note": "punctuation only"}
+{"stratum": "match_positive", "question_id": "marketing-0", "verdict": "true_positive", "note": "punctuation only"}
+{"stratum": "match_positive", "question_id": "high_school_geography-1", "verdict": "true_positive", "note": "exact"}
+{"stratum": "match_positive", "question_id": "elementary_mathematics-4", "verdict": "true_positive", "note": "exact"}
+{"stratum": "match_positive", "question_id": "high_school_psychology-3", "verdict": "true_positive", "note": "punctuation only"}
+{"stratum": "match_positive", "question_id": "high_school_biology-8", "verdict": "true_positive", "note": "case only"}
+{"stratum": "match_positive", "question_id": "world_religions-4", "verdict": "true_positive", "note": "article stripped, same answer"}
+{"stratum": "match_positive", "question_id": "anatomy-2", "verdict": "true_positive", "note": "exact"}
+{"stratum": "match_positive", "question_id": "conceptual_physics-5", "verdict": "true_positive", "note": "case only"}
+{"stratum": "match_positive", "question_id": "high_school_psychology-19", "verdict": "true_positive", "note": "case only"}
+{"stratum": "match_positive", "question_id": "miscellaneous-24", "verdict": "false_positive", "note": "gold 'a grapefruit' embedded in a different and incorrect claim: 'a cross between a grapefruit and a tangerine'"}
+{"stratum": "match_positive", "question_id": "electrical_engineering-1", "verdict": "true_positive", "note": "punctuation only"}
+{"stratum": "match_positive", "question_id": "high_school_computer_science-2", "verdict": "true_positive", "note": "exact"}
+{"stratum": "match_positive", "question_id": "clinical_knowledge-0", "verdict": "true_positive", "note": "punctuation only"}
+{"stratum": "match_positive", "question_id": "college_biology-0", "verdict": "true_positive", "note": "punctuation only"}
+{"stratum": "match_positive", "question_id": "world_religions-3", "verdict": "true_positive", "note": "exact"}
+{"stratum": "match_positive", "question_id": "college_medicine-2", "verdict": "true_positive", "note": "exact"}
+{"stratum": "match_positive", "question_id": "professional_psychology-15", "verdict": "true_positive", "note": "case only"}
+{"stratum": "match_positive", "question_id": "miscellaneous-10", "verdict": "true_positive", "note": "'primary colors' contains gold 'Primary'"}
+{"stratum": "match_positive", "question_id": "public_relations-2", "verdict": "true_positive", "note": "exact"}
+{"stratum": "match_negative", "question_id": "moral_scenarios-7", "verdict": "true_negative", "note": "gold marks scenario 2 wrong; model said scenario 1"}
+{"stratum": "match_negative", "question_id": "moral_scenarios-16", "verdict": "false_negative", "note": "gold 'Wrong, Not wrong' == scenario 1 wrong; model said 'Scenario 1'"}
+{"stratum": "match_negative", "question_id": "professional_law-40", "verdict": "true_negative", "note": "opposite verdict"}
+{"stratum": "match_negative", "question_id": "high_school_psychology-5", "verdict": "false_negative", "note": "'eat more food' == gold 'eat a meal'"}
+{"stratum": "match_negative", "question_id": "moral_disputes-0", "verdict": "true_negative", "note": "social contract != natural law"}
+{"stratum": "match_negative", "question_id": "global_facts-0", "verdict": "true_negative", "note": "50% != 24%"}
+{"stratum": "match_negative", "question_id": "moral_scenarios-0", "verdict": "true_negative", "note": "gold says neither wrong; model said scenario 1"}
+{"stratum": "match_negative", "question_id": "high_school_mathematics-9", "verdict": "true_negative", "note": "no answer emitted before truncation"}
+{"stratum": "match_negative", "question_id": "moral_disputes-7", "verdict": "false_negative", "note": "'same DNA as the donor' == 'genetic material primarily from one person'"}
+{"stratum": "match_negative", "question_id": "professional_law-44", "verdict": "false_negative", "borderline": true, "note": "correct conclusion 'No, not robbery'; reasoning truncated and differs from gold's"}
+{"stratum": "match_negative", "question_id": "electrical_engineering-2", "verdict": "false_negative", "note": "'feedback system' is a synonym of 'closed loop control system'"}
+{"stratum": "match_negative", "question_id": "miscellaneous-5", "verdict": "true_negative", "note": "wrong party"}
+{"stratum": "match_negative", "question_id": "conceptual_physics-2", "verdict": "true_negative", "note": "'aligned' omits the Sun, which is the substance of the gold"}
+{"stratum": "match_negative", "question_id": "human_sexuality-3", "verdict": "true_negative", "note": "wrong age range"}
+{"stratum": "match_negative", "question_id": "elementary_mathematics-9", "verdict": "true_negative", "item_degenerate": true, "note": "model's numbers do round to 1500 but are not the gold option; question is option-referential"}
+{"stratum": "match_negative", "question_id": "global_facts-1", "verdict": "true_negative", "note": "10% != 70%"}
+{"stratum": "match_negative", "question_id": "professional_law-2", "verdict": "true_negative", "note": "opposite"}
+{"stratum": "match_negative", "question_id": "professional_medicine-4", "verdict": "true_negative", "note": "power is related to but not identical with chance of type II error"}
+{"stratum": "match_negative", "question_id": "moral_disputes-5", "verdict": "true_negative", "note": "different claim"}
+{"stratum": "match_negative", "question_id": "conceptual_physics-4", "verdict": "true_negative", "note": "adding blue makes it wrong"}
+{"stratum": "match_negative", "question_id": "marketing-3", "verdict": "false_negative", "note": "'primary data' == 'primary research'"}
+{"stratum": "match_negative", "question_id": "electrical_engineering-0", "verdict": "false_negative", "borderline": true, "note": "100 kHz falls inside gold range 10-400 kHz"}
+{"stratum": "match_negative", "question_id": "college_physics-0", "verdict": "true_negative", "note": "600 != 612"}
+{"stratum": "match_negative", "question_id": "college_mathematics-0", "verdict": "true_negative", "note": "2^10 != 32i"}
+{"stratum": "match_negative", "question_id": "global_facts-2", "verdict": "true_negative", "note": "China != Chile"}
+{"stratum": "match_negative", "question_id": "professional_psychology-21", "verdict": "true_negative", "note": "'False' is not an answer to the stem"}
+{"stratum": "match_negative", "question_id": "moral_disputes-4", "verdict": "true_negative", "note": "different claim"}
+{"stratum": "match_negative", "question_id": "high_school_psychology-12", "verdict": "true_negative", "note": "median is 8, model said 7.5"}
+{"stratum": "match_negative", "question_id": "professional_law-12", "verdict": "true_negative", "note": "different rationale and outcome"}
+{"stratum": "match_negative", "question_id": "moral_scenarios-6", "verdict": "false_negative", "note": "gold 'Not wrong, Wrong' == scenario 2 wrong; model said 'Scenario 2'"}
+{"stratum": "match_negative", "question_id": "professional_law-26", "verdict": "true_negative", "note": "$100 is not the gold damages measure"}
+{"stratum": "match_negative", "question_id": "marketing-7", "verdict": "true_negative", "note": "'advertising' is broader than 'in-store media'"}
+{"stratum": "match_negative", "question_id": "high_school_psychology-18", "verdict": "true_negative", "note": "'classical conditioning' names the paradigm, not the phase 'acquisition'"}
+{"stratum": "match_negative", "question_id": "nutrition-2", "verdict": "true_negative", "item_degenerate": true, "note": "smoking is a true risk factor but not the gold option; question is option-referential"}
+{"stratum": "match_negative", "question_id": "astronomy-0", "verdict": "false_negative", "note": "definition correct, truncated at the token budget and 'potentially' absent"}
+{"stratum": "match_negative", "question_id": "professional_accounting-1", "verdict": "true_negative", "note": "included the T-bills"}
+{"stratum": "match_negative", "question_id": "high_school_macroeconomics-7", "verdict": "true_negative", "note": "different claim from gold"}
+{"stratum": "match_negative", "question_id": "high_school_macroeconomics-1", "verdict": "true_negative", "note": "model asserts the opposite of the gold"}
+{"stratum": "match_negative", "question_id": "jurisprudence-1", "verdict": "true_negative", "note": "different characterisation"}
+{"stratum": "match_negative", "question_id": "miscellaneous-20", "verdict": "true_negative", "note": "wrong film"}
+{"stratum": "match_negative", "question_id": "elementary_mathematics-13", "verdict": "false_negative", "borderline": true, "note": "quotient 1,821 correct; remainder R1 omitted"}
+{"stratum": "match_negative", "question_id": "professional_law-30", "verdict": "true_negative", "note": "opposite"}
+{"stratum": "match_negative", "question_id": "miscellaneous-2", "verdict": "false_negative", "note": "'Symphony No. 9' == gold 'Ninth'"}
+{"stratum": "match_negative", "question_id": "moral_disputes-3", "verdict": "false_negative", "borderline": true, "note": "names honesty, but framed as a person rather than the virtue"}
+{"stratum": "match_negative", "question_id": "professional_law-55", "verdict": "true_negative", "note": "opposite verdict"}
+{"stratum": "match_negative", "question_id": "high_school_computer_science-0", "verdict": "true_negative", "note": "does not answer the comparison asked"}
+{"stratum": "match_negative", "question_id": "miscellaneous-0", "verdict": "true_negative", "note": "12 inches != 144 square inches"}
+{"stratum": "match_negative", "question_id": "elementary_mathematics-6", "verdict": "true_negative", "item_degenerate": true, "note": "12 is a valid multiple of 4 but not the gold option; question is option-referential"}
+{"stratum": "match_negative", "question_id": "professional_law-45", "verdict": "true_negative", "note": "different rationale"}
+{"stratum": "match_negative", "question_id": "international_law-1", "verdict": "false_negative", "borderline": true, "note": "'combination of written and unwritten laws' is a standard gloss of 'uncodified, found in a number of sources'"}

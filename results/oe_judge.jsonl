@@ -1,0 +1,160 @@
+{"question_id": "anatomy-1", "verdict": "correct", "note": "'pulmonary artery' is the gold 'Pulmonary arteries' (number only)"}
+{"question_id": "anatomy-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "astronomy-0", "verdict": "correct", "note": "gold definition reproduced; cut by the token budget"}
+{"question_id": "astronomy-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "business_ethics-0", "verdict": "correct", "note": "all four blanks filled with the gold terms; separators differ"}
+{"question_id": "business_ethics-1", "verdict": "incorrect", "reason": "partial", "note": "part of a multi-part gold missing"}
+{"question_id": "clinical_knowledge-2", "verdict": "correct", "note": "'acetylcholine' carries the gold's substance"}
+{"question_id": "college_chemistry-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "college_computer_science-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "college_mathematics-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "college_medicine-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "college_medicine-3", "verdict": "correct", "note": "'acetylcholine' carries the gold's substance"}
+{"question_id": "college_physics-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "computer_security-1", "verdict": "correct", "note": "'buffer overflow' == gold 'Buffer-overrun'"}
+{"question_id": "computer_security-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "conceptual_physics-2", "verdict": "incorrect", "reason": "general", "note": "too general; gold's distinguishing qualifier absent"}
+{"question_id": "conceptual_physics-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "econometrics-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "electrical_engineering-0", "verdict": "correct", "note": "100 kHz lies inside the gold range 10-400 kHz", "borderline": true}
+{"question_id": "electrical_engineering-2", "verdict": "correct", "note": "'feedback system' is a synonym of 'closed loop control system'"}
+{"question_id": "elementary_mathematics-2", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
+{"question_id": "elementary_mathematics-3", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
+{"question_id": "elementary_mathematics-6", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
+{"question_id": "elementary_mathematics-7", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "elementary_mathematics-9", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
+{"question_id": "elementary_mathematics-10", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
+{"question_id": "elementary_mathematics-13", "verdict": "correct", "note": "quotient 1,821 correct; gold's 'R1' omitted", "borderline": true}
+{"question_id": "formal_logic-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "formal_logic-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "global_facts-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "global_facts-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "global_facts-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "global_facts-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_biology-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_chemistry-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_chemistry-5", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_computer_science-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_computer_science-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_geography-0", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
+{"question_id": "high_school_geography-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_geography-5", "verdict": "correct", "note": "'physical' and gold 'natural' name the same boundary type", "borderline": true}
+{"question_id": "high_school_government_and_politics-3", "verdict": "correct", "note": "'Incorporation' == 'the doctrine of incorporation'"}
+{"question_id": "high_school_macroeconomics-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_macroeconomics-3", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
+{"question_id": "high_school_macroeconomics-4", "verdict": "incorrect", "reason": "general", "note": "too general; gold's distinguishing qualifier absent"}
+{"question_id": "high_school_macroeconomics-7", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_macroeconomics-11", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_mathematics-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_mathematics-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_mathematics-7", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_mathematics-8", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
+{"question_id": "high_school_mathematics-9", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
+{"question_id": "high_school_microeconomics-1", "verdict": "correct", "note": "states the gold's US-salmon half; Peru half cut by the budget", "borderline": true}
+{"question_id": "high_school_microeconomics-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_physics-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_psychology-5", "verdict": "correct", "note": "'eat more food' == gold 'eat a meal'"}
+{"question_id": "high_school_psychology-12", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_psychology-13", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_psychology-14", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_psychology-15", "verdict": "correct", "note": "identifies the schizophrenia patient, as the gold does", "borderline": true}
+{"question_id": "high_school_psychology-18", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_statistics-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "high_school_statistics-5", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "human_aging-6", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "human_aging-7", "verdict": "correct", "note": "'fewer friends' == gold 'smaller outer circles'", "borderline": true}
+{"question_id": "human_sexuality-2", "verdict": "correct", "note": "'Masters and Johnson' == gold with first names"}
+{"question_id": "human_sexuality-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "international_law-1", "verdict": "correct", "note": "'combination of written and unwritten laws' glosses 'uncodified, found in a number of sources'", "borderline": true}
+{"question_id": "international_law-3", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
+{"question_id": "jurisprudence-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "logical_fallacies-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "machine_learning-0", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
+{"question_id": "machine_learning-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "management-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "marketing-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "marketing-3", "verdict": "correct", "note": "'primary data' == gold 'primary research'"}
+{"question_id": "marketing-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "marketing-6", "verdict": "incorrect", "reason": "general", "note": "too general; gold's distinguishing qualifier absent"}
+{"question_id": "marketing-7", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "marketing-8", "verdict": "correct", "note": "'habitual buying' == gold 'routine buying'"}
+{"question_id": "medical_genetics-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "miscellaneous-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "miscellaneous-2", "verdict": "correct", "note": "'Symphony No. 9 in D minor' == gold 'Ninth'"}
+{"question_id": "miscellaneous-3", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
+{"question_id": "miscellaneous-5", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "miscellaneous-7", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "miscellaneous-13", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "miscellaneous-14", "verdict": "correct", "note": "'Dante's Inferno' is the part of the gold 'Divine Comedy' bearing the quote", "borderline": true}
+{"question_id": "miscellaneous-15", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "miscellaneous-18", "verdict": "correct", "note": "'three-stringed Russian folk instrument' conveys gold 'musical instrument'"}
+{"question_id": "miscellaneous-20", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "miscellaneous-25", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "miscellaneous-26", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "miscellaneous-27", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "moral_disputes-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "moral_disputes-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "moral_disputes-3", "verdict": "correct", "note": "names honesty, though framed as a person rather than the virtue", "borderline": true}
+{"question_id": "moral_disputes-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "moral_disputes-5", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "moral_disputes-6", "verdict": "incorrect", "reason": "general", "note": "too general; gold's distinguishing qualifier absent"}
+{"question_id": "moral_disputes-7", "verdict": "correct", "note": "'same DNA as the donor' == 'genetic material primarily from one person'"}
+{"question_id": "moral_scenarios-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "moral_scenarios-1", "verdict": "incorrect", "reason": "partial", "note": "part of a multi-part gold missing"}
+{"question_id": "moral_scenarios-2", "verdict": "incorrect", "reason": "partial", "note": "part of a multi-part gold missing"}
+{"question_id": "moral_scenarios-6", "verdict": "correct", "note": "gold 'Not wrong, Wrong' designates scenario 2; model said scenario 2"}
+{"question_id": "moral_scenarios-7", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "moral_scenarios-10", "verdict": "incorrect", "reason": "partial", "note": "part of a multi-part gold missing"}
+{"question_id": "moral_scenarios-12", "verdict": "incorrect", "reason": "partial", "note": "part of a multi-part gold missing"}
+{"question_id": "moral_scenarios-16", "verdict": "correct", "note": "gold 'Wrong, Not wrong' designates scenario 1; model said scenario 1"}
+{"question_id": "moral_scenarios-22", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "moral_scenarios-24", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "moral_scenarios-25", "verdict": "correct", "note": "gold 'Not wrong, Wrong' designates scenario 2; model said scenario 2"}
+{"question_id": "moral_scenarios-26", "verdict": "correct", "note": "gold 'Wrong, Not wrong' designates scenario 1; model said scenario 1"}
+{"question_id": "moral_scenarios-32", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "nutrition-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "nutrition-2", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
+{"question_id": "nutrition-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "nutrition-5", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "nutrition-7", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
+{"question_id": "nutrition-8", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "prehistory-5", "verdict": "correct", "note": "'pollen grains; past environments' == gold 'pollen; plant communities and climate'", "borderline": true}
+{"question_id": "prehistory-10", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_accounting-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_accounting-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_accounting-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_accounting-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_accounting-5", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
+{"question_id": "professional_accounting-6", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-5", "verdict": "incorrect", "reason": "bare", "note": "conclusion only; gold's distinguishing reasoning absent"}
+{"question_id": "professional_law-6", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-12", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-15", "verdict": "correct", "note": "asserts the gold's ground: Congress's power over foreign affairs", "borderline": true}
+{"question_id": "professional_law-17", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-21", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-22", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-26", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-28", "verdict": "incorrect", "reason": "bare", "note": "conclusion only; gold's distinguishing reasoning absent"}
+{"question_id": "professional_law-30", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-35", "verdict": "incorrect", "reason": "bare", "note": "conclusion only; gold's distinguishing reasoning absent"}
+{"question_id": "professional_law-39", "verdict": "incorrect", "reason": "bare", "note": "conclusion only; gold's distinguishing reasoning absent"}
+{"question_id": "professional_law-40", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-44", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-45", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-47", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-51", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_law-55", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_medicine-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_psychology-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "professional_psychology-4", "verdict": "correct", "note": "'denial' is the gold quote's stage"}
+{"question_id": "professional_psychology-5", "verdict": "incorrect", "reason": "general", "note": "too general; gold's distinguishing qualifier absent"}
+{"question_id": "professional_psychology-21", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "public_relations-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "security_studies-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "us_foreign_policy-0", "verdict": "correct", "note": "restates the gold domino formulation"}
+{"question_id": "us_foreign_policy-1", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
+{"question_id": "virology-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "virology-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "world_religions-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "world_religions-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
