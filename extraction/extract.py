@@ -9,23 +9,33 @@ Capture point is ``resid_post`` (block output), decided here: it is the vector t
 propagates to the next block and, at the final block, feeds ``ln_final`` -> unembed.
 ``resid_pre`` would double-count the same vectors across adjacent layers.
 
+Checkpoint 3 adds the full run: every question x every format, per-format float16
+tensors ``results/act_{format}.pt`` of shape ``(n_questions, n_layers, d_model)``,
+model outputs (``results/outputs.jsonl``) and behavioral accuracy
+(``results/behavioral_summary.json``). For ``oe`` prompts the behavioral output is a
+greedy continuation of <= 16 new tokens truncated at the first newline
+(ARCHITECTURE.md section 5); for the MCQ formats it is the greedy next token.
+
 This module is the only code that touches the model; downstream metrics run over the
 saved tensors. Run from the repo root:
 
     uv run python -m extraction.extract --subset 10      # Checkpoint 2 validation subset
+    uv run python -m extraction.extract --full           # Checkpoint 3 full run
 """
 from __future__ import annotations
 
 import argparse
-from collections import defaultdict
+import json
+from collections import Counter, defaultdict
 from pathlib import Path
-from typing import List, Tuple
+from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 import torch
+from tqdm import tqdm
 from transformer_lens import HookedTransformer
 
-from data.schema import PromptRecord, read_records
+from data.schema import FORMATS, LETTERS, PromptRecord, read_records, write_records
 
 DEFAULT_MODEL = "google/gemma-2-2b"
 _REPO = Path(__file__).resolve().parent.parent
@@ -34,10 +44,19 @@ RESULTS_DIR = _REPO / "results"
 
 
 def load_model(model_name: str = DEFAULT_MODEL) -> HookedTransformer:
-    """Load the model in bfloat16 (ARCHITECTURE.md section 5: float32 will not fit 8 GB)."""
+    """Load the model in bfloat16 (ARCHITECTURE.md section 5: float32 will not fit 8 GB).
+
+    Loaded without TransformerLens weight processing: ``from_pretrained`` upcasts the
+    full state dict to float32 while folding (>27 GB peak for Gemma-2-2B, beyond this
+    machine), and of the processing steps only ``center_writing_weights`` would alter
+    ``resid_post`` — Gemma's RMSNorm fold is resid-preserving and ``center_unembed``
+    is disabled by logit softcapping. Activations are therefore in the raw-weight
+    basis (mean direction retained).
+    """
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    model = HookedTransformer.from_pretrained(model_name, device=device,
-                                              dtype=torch.bfloat16)
+    model = HookedTransformer.from_pretrained_no_processing(
+        model_name, device=device, dtype=torch.bfloat16
+    )
     model.eval()
     return model
 
@@ -142,13 +161,164 @@ def run_subset(n: int, model_name: str) -> None:
         print(f"[{r.question_id}] {r.format:11s} answer={r.model_answer!r}")
 
 
+# --- Checkpoint 3: full run & behavioral outputs ---------------------------------
+
+GEN_MAX_NEW_TOKENS = 16  # oe continuation budget (ARCHITECTURE.md section 5)
+
+
+@torch.no_grad()
+def greedy_continuation(model: HookedTransformer, prompt: str,
+                        max_new_tokens: int = GEN_MAX_NEW_TOKENS) -> str:
+    """Greedy short continuation for ``oe`` prompts, truncated at the first newline.
+
+    Correctness scoring over this string lands in Checkpoint 5; here we only record it.
+    """
+    tokens = model.to_tokens(prompt)
+    out = model.generate(tokens, max_new_tokens=max_new_tokens, do_sample=False,
+                         stop_at_eos=True, verbose=False, return_type="tokens")
+    continuation = model.tokenizer.decode(out[0, tokens.shape[1]:],
+                                          skip_special_tokens=True)
+    return continuation.split("\n")[0].strip()
+
+
+def parse_letter(model_answer: str) -> Optional[str]:
+    """The A-D letter in a greedy MCQ decode (e.g. ' A' -> 'A'), or None."""
+    s = model_answer.strip().upper()
+    return s[0] if s and s[0] in LETTERS else None
+
+
+def behavioral_summary(records: List[PromptRecord], model_name: str) -> dict:
+    """Per-format behavioral accuracy (MCQ letter match) + oe output coverage."""
+    summary: dict = {"model": model_name, "n_records": len(records)}
+    for fmt in ("mcq", "mcq_shuffle", "mcq_nota"):
+        rows = [r for r in records if r.format == fmt]
+        parsed = [(parse_letter(r.model_answer), r.correct_label) for r in rows]
+        n_correct = sum(p == gold for p, gold in parsed)
+        summary[fmt] = {
+            "n": len(rows),
+            "n_letter_parsed": sum(p is not None for p, _ in parsed),
+            "n_correct": n_correct,
+            "accuracy": n_correct / len(rows) if rows else None,
+            "letter_distribution": {str(k): v for k, v in
+                                    Counter(p for p, _ in parsed).items()},
+        }
+    oe_rows = [r for r in records if r.format == "oe"]
+    summary["oe"] = {
+        "n": len(oe_rows),
+        "n_nonempty": sum(bool(r.model_answer) for r in oe_rows),
+        "note": "oe correctness scoring is Checkpoint 5",
+    }
+    return summary
+
+
+def run_full(model_name: str) -> None:
+    """Extract all questions x all formats; save tensors + outputs + accuracy."""
+    records = read_records(PROMPTS_PATH)
+
+    # Canonical question order = first appearance in prompts.jsonl; row i of every
+    # per-format tensor is question q_order[i] (activation_path keys into this).
+    q_order: List[str] = []
+    seen = set()
+    for r in records:
+        if r.question_id not in seen:
+            seen.add(r.question_id)
+            q_order.append(r.question_id)
+    row = {qid: i for i, qid in enumerate(q_order)}
+    n_q = len(q_order)
+    print(f"full run: {n_q} questions x {len(FORMATS)} formats = {len(records)} prompts",
+          flush=True)
+
+    model = load_model(model_name)
+    n_layers, d_model = model.cfg.n_layers, model.cfg.d_model
+    print(f"model: {model_name} | n_layers={n_layers} d_model={d_model} "
+          f"| device={model.cfg.device}", flush=True)
+
+    acts = {fmt: np.zeros((n_q, n_layers, d_model), dtype=np.float32)
+            for fmt in FORMATS}
+    filled = {fmt: np.zeros(n_q, dtype=bool) for fmt in FORMATS}
+    final_by_qid: Dict[str, Dict[str, int]] = defaultdict(dict)
+
+    for r in tqdm(records, desc="extract", unit="prompt"):
+        a, final_id, next_token = extract_one(model, r.prompt)
+        i = row[r.question_id]
+        acts[r.format][i] = a
+        filled[r.format][i] = True
+        final_by_qid[r.question_id][r.format] = final_id
+        r.model_answer = (greedy_continuation(model, r.prompt)
+                          if r.format == "oe" else next_token)
+        r.activation_path = f"act_{r.format}.pt:{i}"
+
+    # Save first, verify after: extraction is the expensive artifact, a failed
+    # check should not throw it away (ARCHITECTURE.md section 7, decision 4).
+    RESULTS_DIR.mkdir(exist_ok=True)
+    for fmt in FORMATS:
+        t = torch.from_numpy(acts[fmt]).to(torch.float16)
+        out = RESULTS_DIR / f"act_{fmt}.pt"
+        torch.save({"acts": t, "question_ids": q_order, "format": fmt,
+                    "model": model_name, "hook": "resid_post"}, out)
+        print(f"saved -> {out}  {tuple(t.shape)} float16")
+
+    write_records(records, RESULTS_DIR / "outputs.jsonl")
+    summary = behavioral_summary(records, model_name)
+    with open(RESULTS_DIR / "behavioral_summary.json", "w", encoding="utf-8") as f:
+        json.dump(summary, f, indent=2)
+    print(f"saved -> {RESULTS_DIR / 'outputs.jsonl'} ({len(records)} records)")
+    print(f"saved -> {RESULTS_DIR / 'behavioral_summary.json'}")
+
+    verify_full(model, acts, filled, final_by_qid, summary, n_q)
+
+
+def verify_full(model, acts, filled, final_by_qid, summary, n_q) -> None:
+    """Checkpoint 3 verification gate: shapes, NaNs/inf, alignment, believable accuracy."""
+    problems: List[str] = []
+    n_layers, d_model = model.cfg.n_layers, model.cfg.d_model
+    for fmt in FORMATS:
+        if not filled[fmt].all():
+            problems.append(f"{fmt}: {int((~filled[fmt]).sum())} rows never filled")
+        if acts[fmt].shape != (n_q, n_layers, d_model):
+            problems.append(f"{fmt}: bad shape {acts[fmt].shape}")
+        if np.isnan(acts[fmt]).any():
+            problems.append(f"{fmt}: NaNs in activations")
+        max_abs = float(np.abs(acts[fmt]).max())
+        if max_abs >= 65504:  # float16 max — the saved tensor would contain inf
+            problems.append(f"{fmt}: float16 overflow (max |x| = {max_abs:.3g})")
+    misaligned = [qid for qid, fmts in final_by_qid.items()
+                  if len(set(fmts.values())) != 1]
+    if misaligned:
+        problems.append(f"final token misaligned across formats for {len(misaligned)} "
+                        f"questions, e.g. {misaligned[:3]}")
+
+    print("\n--- behavioral accuracy ---")
+    for fmt in ("mcq", "mcq_shuffle", "mcq_nota"):
+        s = summary[fmt]
+        print(f"{fmt:12s} acc={s['accuracy']:.3f}  "
+              f"({s['n_correct']}/{s['n']}, letters parsed {s['n_letter_parsed']})")
+    if not 0.25 <= summary["mcq"]["accuracy"] <= 0.90:
+        problems.append(f"mcq accuracy {summary['mcq']['accuracy']:.3f} outside "
+                        f"believable range [0.25, 0.90] for Gemma-2-2B on MMLU")
+    print(f"{'oe':12s} {summary['oe']['n_nonempty']}/{summary['oe']['n']} "
+          f"non-empty continuations (scored in Checkpoint 5)")
+
+    if problems:
+        print("\nVERIFY FAILED (artifacts were still saved):")
+        for p in problems:
+            print(f"  - {p}")
+        raise SystemExit(1)
+    print("\nverify: all Checkpoint 3 gates passed")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--subset", type=int, default=10,
                         help="number of questions (x4 formats each) to extract")
+    parser.add_argument("--full", action="store_true",
+                        help="run every question and save per-format tensors")
     args = parser.parse_args()
-    run_subset(args.subset, args.model)
+    if args.full:
+        run_full(args.model)
+    else:
+        run_subset(args.subset, args.model)
 
 
 if __name__ == "__main__":

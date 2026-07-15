@@ -28,8 +28,10 @@ def main() -> None:
         print(f"gpu: {props.name} ({props.total_memory / 2**30:.1f} GiB)", flush=True)
 
     # float32 (the TransformerLens default) does not fit the 8 GB local GPU — see
-    # ARCHITECTURE.md §5.
-    model = HookedTransformer.from_pretrained(
+    # ARCHITECTURE.md §5. Weight processing is skipped: it upcasts the state dict
+    # to float32 (>27 GB peak, beyond this machine's 24 GB); extract.load_model
+    # documents the activation-semantics rationale.
+    model = HookedTransformer.from_pretrained_no_processing(
         args.model, device=device, dtype=torch.bfloat16
     )
     print(f"model: {args.model} | n_layers={model.cfg.n_layers} "

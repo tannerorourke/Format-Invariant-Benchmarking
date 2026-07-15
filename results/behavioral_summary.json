@@ -1,0 +1,46 @@
+{
+  "model": "google/gemma-2-2b",
+  "n_records": 2000,
+  "mcq": {
+    "n": 500,
+    "n_letter_parsed": 499,
+    "n_correct": 271,
+    "accuracy": 0.542,
+    "letter_distribution": {
+      "D": 145,
+      "A": 76,
+      "C": 124,
+      "B": 154,
+      "None": 1
+    }
+  },
+  "mcq_shuffle": {
+    "n": 500,
+    "n_letter_parsed": 500,
+    "n_correct": 251,
+    "accuracy": 0.502,
+    "letter_distribution": {
+      "B": 118,
+      "D": 149,
+      "A": 78,
+      "C": 155
+    }
+  },
+  "mcq_nota": {
+    "n": 500,
+    "n_letter_parsed": 500,
+    "n_correct": 39,
+    "accuracy": 0.078,
+    "letter_distribution": {
+      "D": 125,
+      "C": 132,
+      "A": 86,
+      "B": 157
+    }
+  },
+  "oe": {
+    "n": 500,
+    "n_nonempty": 195,
+    "note": "oe correctness scoring is Checkpoint 5"
+  }
+}
