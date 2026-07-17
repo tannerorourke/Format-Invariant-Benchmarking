@@ -1,6 +1,6 @@
 """Primary validation: does FIRS predict open-ended correctness?
 
-Tests the central claim (ARCHITECTURE.md section 1) — a question whose representation
+Tests the central claim — a question whose representation
 shifts little between MCQ and open-ended form is one the model could answer from the
 question alone. Regresses OE correctness on the per-question FIRS score and reports
 the point-biserial correlation, a logistic fit, and AUC with a bootstrap CI.
@@ -8,15 +8,15 @@ the point-biserial correlation, a logistic fit, and AUC with a bootstrap CI.
 Results are reported over three cuts, because "wrong" has three different meanings
 here and they must not be conflated:
 
-- ``all``        every question; an empty continuation counts as an OE failure.
-- ``nonempty``   questions the model actually attempted — separates "won't answer"
+- 'all'        every question; an empty continuation counts as an OE failure.
+- 'nonempty'   questions the model actually attempted — separates "won't answer"
                  from "answers wrongly".
-- ``answerable`` questions that are self-contained open-ended (not cloze /
+- 'answerable' questions that are self-contained open-ended (not cloze /
                  Statement-1/2 / option-referential). This is the control for the
                  confound that degenerate items are low-FIRS *and* OE-unanswerable
                  for the same item-level reason, independent of model knowledge.
 
-Run from the repo root:
+Run from the repo root ('--tag' reads/writes the suffixed artifacts):
 
     uv run python -m metrics.validate [--scorer match|judge]
 """
@@ -39,15 +39,15 @@ BOOTSTRAP_N = 10000
 BOOTSTRAP_SEED = 42
 
 
-def load_joined(scorer: str) -> pd.DataFrame:
+def load_joined(scorer: str, suffix: str = "") -> pd.DataFrame:
     """FIRS scores joined to OE outcomes, one row per question."""
-    firs = pd.read_csv(RESULTS_DIR / "scores.csv")
-    oe = pd.read_csv(RESULTS_DIR / "oe_scores.csv")
+    firs = pd.read_csv(RESULTS_DIR / f"scores{suffix}.csv")
+    oe = pd.read_csv(RESULTS_DIR / f"oe_scores{suffix}.csv")
     df = firs.merge(oe.drop(columns=["subject"]), on="question_id", validate="1:1")
 
     df["correct_on_oe"] = df["match_correct"]
     if scorer == "judge":
-        judge_path = RESULTS_DIR / "oe_judge.jsonl"
+        judge_path = RESULTS_DIR / f"oe_judge{suffix}.jsonl"
         verdicts: Dict[str, bool] = {}
         with open(judge_path, encoding="utf-8") as f:
             for line in f:
@@ -109,9 +109,12 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scorer", choices=("match", "judge"), default="match",
                         help="deterministic normalized match, or match + LLM-judge flips")
+    parser.add_argument("--tag", default="",
+                        help="artifact name suffix, e.g. '5shot'")
     args = parser.parse_args()
+    suffix = f"_{args.tag}" if args.tag else ""
 
-    df = load_joined(args.scorer)
+    df = load_joined(args.scorer, suffix)
     print(f"scorer: {args.scorer} | {len(df)} questions | "
           f"OE-correct {int(df.correct_on_oe.sum())}")
 
@@ -124,7 +127,7 @@ def main() -> None:
     report = {"scorer": args.scorer,
               "results": [analyse(d, name) for name, d in cuts.items()]}
 
-    out = RESULTS_DIR / f"validation_{args.scorer}.json"
+    out = RESULTS_DIR / f"validation_{args.scorer}{suffix}.json"
     with open(out, "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2)
     print(f"\nsaved -> {out}")
@@ -160,7 +163,7 @@ def verify(report: dict) -> None:
         raise SystemExit(1)
     print("verify: statistics computed validly for every cut")
 
-    print("\n--- claim assessment (ARCHITECTURE.md section 1) ---")
+    print("\n--- claim assessment ---")
     print("claim: high FIRS (stable representation) -> more likely correct open-ended")
     for cut in ("all", "nonempty", "answerable", "answerable_nonempty"):
         r = by_cut.get(cut)

@@ -1,7 +1,7 @@
 """Construct-validity checks on FIRS: what does the score actually measure?
 
-The primary validation (metrics/validate.py) contradicts the claim in
-ARCHITECTURE.md section 1 — higher FIRS goes with *worse* open-ended performance.
+The primary validation (metrics/validate.py) contradicts the central claim —
+higher FIRS goes with *worse* open-ended performance.
 This module asks whether FIRS carries format-exploitation information at all, by
 testing what else it tracks. Each check is a prediction the construct makes:
 
@@ -13,9 +13,9 @@ testing what else it tracks. Each check is a prediction the construct makes:
    predicts plain MCQ accuracy as strongly, it is tracking general question
    difficulty rather than anything about format.
 
-3. **Option-content sensitivity.** ``mcq_nota`` destroys the correct option's text
+3. **Option-content sensitivity.** 'mcq_nota' destroys the correct option's text
    while keeping the template. If FIRS measures how much the options contribute to
-   the representation, ``firs_nota`` must differ from ``firs`` substantially. If the
+   the representation, 'firs_nota' must differ from 'firs' substantially. If the
    two are near-identical, the score is driven by the template rather than by what
    the options say.
 
@@ -23,14 +23,15 @@ testing what else it tracks. Each check is a prediction the construct makes:
    *right* on MCQ: an exploiter is MCQ-correct but OE-wrong, a knower is correct on
    both. Restricted to MCQ-correct items, FIRS must separate the two.
 
-Writes ``results/confound_report.json``.
+Writes 'results/confound_report.json'.
 
-Run from the repo root:
+Run from the repo root ('--tag' reads/writes the suffixed artifacts):
 
     uv run python -m metrics.confounds
 """
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 from typing import Dict
@@ -46,10 +47,10 @@ _REPO = Path(__file__).resolve().parent.parent
 RESULTS_DIR = _REPO / "results"
 
 
-def build_frame() -> pd.DataFrame:
+def build_frame(suffix: str = "") -> pd.DataFrame:
     """FIRS scores + OE outcomes + MCQ behaviour + prompt geometry, per question."""
     by_qid: Dict[str, dict] = {}
-    for r in read_records(RESULTS_DIR / "outputs.jsonl"):
+    for r in read_records(RESULTS_DIR / f"outputs{suffix}.jsonl"):
         by_qid.setdefault(r.question_id, {})[r.format] = r
 
     def letter(ans: str):
@@ -71,13 +72,13 @@ def build_frame() -> pd.DataFrame:
         })
     behaviour = pd.DataFrame(rows)
 
-    firs = pd.read_csv(RESULTS_DIR / "scores.csv")
-    oe = pd.read_csv(RESULTS_DIR / "oe_scores.csv").drop(columns=["subject"])
+    firs = pd.read_csv(RESULTS_DIR / f"scores{suffix}.csv")
+    oe = pd.read_csv(RESULTS_DIR / f"oe_scores{suffix}.csv").drop(columns=["subject"])
     df = firs.merge(oe, on="question_id", validate="1:1") \
              .merge(behaviour, on="question_id", validate="1:1")
 
     judge = {}
-    with open(RESULTS_DIR / "oe_judge.jsonl", encoding="utf-8") as f:
+    with open(RESULTS_DIR / f"oe_judge{suffix}.jsonl", encoding="utf-8") as f:
         for line in f:
             r = json.loads(line)
             judge[r["question_id"]] = r["verdict"] == "correct"
@@ -95,7 +96,13 @@ def partial_corr(x: np.ndarray, y: np.ndarray, z: np.ndarray) -> float:
 
 
 def main() -> None:
-    df = build_frame()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--tag", default="",
+                        help="artifact name suffix, e.g. '5shot'")
+    args = parser.parse_args()
+    suffix = f"_{args.tag}" if args.tag else ""
+
+    df = build_frame(suffix)
     report: dict = {"n_questions": len(df)}
 
     print("=== 1. prompt geometry ===")
@@ -191,7 +198,7 @@ def main() -> None:
           f"controlling question_len r={surv['partial_r_given_question_len']:+.3f}")
     report["geometry_control"] = surv
 
-    out = RESULTS_DIR / "confound_report.json"
+    out = RESULTS_DIR / f"confound_report{suffix}.json"
     with open(out, "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2)
     print(f"\nsaved -> {out}")

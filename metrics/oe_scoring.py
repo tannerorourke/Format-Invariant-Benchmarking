@@ -1,7 +1,7 @@
 """Open-ended correctness scoring for the FIRS primary validation.
 
-Scores each ``oe`` greedy continuation against the gold answer string with a
-deterministic normalized match (ARCHITECTURE.md section 8), and flags items whose
+Scores each 'oe' greedy continuation against the gold answer string with a
+deterministic normalized match, and flags items whose
 *question* is degenerate in open-ended form.
 
 Matching: both sides are lowercased, stripped of punctuation and articles, and
@@ -12,14 +12,14 @@ continuations score incorrect — declining to answer is a behavioral OE failure
 
 The rule is deliberately conservative: its dominant error is the *false negative*
 (model right, wording different), which attenuates the FIRS correlation rather than
-inflating it. The stratified audit (``--audit-sample``) measures both error rates.
+inflating it. The stratified audit ('--audit-sample') measures both error rates.
 
 OE-degenerate flags mark questions that cannot be answered without the options —
 cloze blanks, Statement-1/2 pairs, option-referential stems — so the primary
 validation can be reported within the answerable subset and separate "the item is
 broken open-ended" from "the model did not know".
 
-Run from the repo root:
+Run from the repo root ('--tag' reads/writes the suffixed artifacts):
 
     uv run python -m metrics.oe_scoring                  # score -> results/oe_scores.csv
     uv run python -m metrics.oe_scoring --audit-sample   # emit the stratified audit set
@@ -38,7 +38,6 @@ from data.schema import read_records
 
 _REPO = Path(__file__).resolve().parent.parent
 RESULTS_DIR = _REPO / "results"
-OUTPUTS_PATH = RESULTS_DIR / "outputs.jsonl"
 
 ARTICLES = {"a", "an", "the"}
 AUDIT_SEED = 42
@@ -62,7 +61,7 @@ def normalize(text: str) -> List[str]:
 
 
 def contains_tokens(haystack: List[str], needle: List[str]) -> bool:
-    """True if ``needle`` occurs as a contiguous run of tokens inside ``haystack``."""
+    """True if 'needle' occurs as a contiguous run of tokens inside 'haystack'."""
     if not needle or len(needle) > len(haystack):
         return False
     return any(haystack[i:i + len(needle)] == needle
@@ -89,10 +88,14 @@ def oe_degenerate(question: str) -> Optional[str]:
     return None
 
 
-def score_frame() -> pd.DataFrame:
+def artifact_suffix(tag: str) -> str:
+    return f"_{tag}" if tag else ""
+
+
+def score_frame(suffix: str = "") -> pd.DataFrame:
     """One row per question: OE continuation, match verdict, answerability flags."""
     rows = []
-    for r in read_records(OUTPUTS_PATH):
+    for r in read_records(RESULTS_DIR / f"outputs{suffix}.jsonl"):
         if r.format != "oe":
             continue
         reason = oe_degenerate(r.question)
@@ -110,7 +113,7 @@ def score_frame() -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def write_audit_sample(scores: pd.DataFrame) -> Path:
+def write_audit_sample(scores: pd.DataFrame, suffix: str = "") -> Path:
     """Stratified audit set: match-positives (FP rate) + non-empty match-negatives (FN rate)."""
     pos = scores[scores.match_correct]
     neg = scores[~scores.match_correct & scores.nonempty]
@@ -120,7 +123,7 @@ def write_audit_sample(scores: pd.DataFrame) -> Path:
         pos.sample(n=n_pos, random_state=AUDIT_SEED).assign(stratum="match_positive"),
         neg.sample(n=n_neg, random_state=AUDIT_SEED).assign(stratum="match_negative"),
     ])
-    out = RESULTS_DIR / "oe_audit_sample.jsonl"
+    out = RESULTS_DIR / f"oe_audit_sample{suffix}.jsonl"
     with open(out, "w", encoding="utf-8") as f:
         for _, r in sample.iterrows():
             f.write(json.dumps({
@@ -139,10 +142,13 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--audit-sample", action="store_true",
                         help="also emit the stratified audit set for manual labelling")
+    parser.add_argument("--tag", default="",
+                        help="artifact name suffix, e.g. '5shot'")
     args = parser.parse_args()
+    suffix = artifact_suffix(args.tag)
 
-    scores = score_frame()
-    out = RESULTS_DIR / "oe_scores.csv"
+    scores = score_frame(suffix)
+    out = RESULTS_DIR / f"oe_scores{suffix}.csv"
     scores.to_csv(out, index=False)
     print(f"saved -> {out} ({len(scores)} questions)")
 
@@ -163,7 +169,7 @@ def main() -> None:
           f"match-correct {ans.match_correct.mean():.1%}")
 
     if args.audit_sample:
-        write_audit_sample(scores)
+        write_audit_sample(scores, suffix)
 
 
 if __name__ == "__main__":

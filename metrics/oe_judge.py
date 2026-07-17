@@ -1,11 +1,11 @@
 """Judge pass over open-ended answers the deterministic scorer marked incorrect.
 
-The stratified audit (``results/oe_audit_labels.jsonl``) measured the normalized-match
-scorer at a 4 % false-positive rate but a 16-26 % false-negative rate: MMLU gold
-strings are frequently verbose option sentences, so a correct short answer
-("acetylcholine" for "acetylcholine which traverses the neuromuscular junction") or a
-paraphrase ("Symphony No. 9" for "Ninth") fails a string match. That exceeds the 10 %
-escalation threshold in ARCHITECTURE.md section 8, so a judge re-scores the non-empty
+The normalized-match scorer's dominant error is the false negative: MMLU gold strings
+are frequently verbose option sentences, so a correct short answer ("acetylcholine"
+for "acetylcholine which traverses the neuromuscular junction") or a paraphrase
+("Symphony No. 9" for "Ninth") fails a string match. When the stratified audit
+('results/oe_audit_labels.jsonl') measures a false-negative rate above the 10 %
+escalation threshold, a judge re-scores the non-empty
 match-negatives. It only ever flips a false negative to correct; match-positives stand.
 
 Judge protocol (applied blind to FIRS — the judged fields are question, gold answer and
@@ -23,15 +23,16 @@ continuation only):
    conclusion and differ only in the reasoning the gold supplies.
 5. Missing part of a multi-part gold is incorrect.
 
-The judgments are persisted in ``results/oe_judge.jsonl``; this module documents the
+The judgments are persisted in 'results/oe_judge.jsonl'; this module documents the
 protocol and validates that artifact against the scorer output.
 
-Run from the repo root:
+Run from the repo root ('--tag' reads the suffixed artifacts):
 
     uv run python -m metrics.oe_judge      # validate coverage + report flips
 """
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 
@@ -39,15 +40,20 @@ import pandas as pd
 
 _REPO = Path(__file__).resolve().parent.parent
 RESULTS_DIR = _REPO / "results"
-JUDGE_PATH = RESULTS_DIR / "oe_judge.jsonl"
 VERDICTS = {"correct", "incorrect"}
 
 
 def main() -> None:
-    scores = pd.read_csv(RESULTS_DIR / "oe_scores.csv")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--tag", default="",
+                        help="artifact name suffix, e.g. '5shot'")
+    args = parser.parse_args()
+    suffix = f"_{args.tag}" if args.tag else ""
+
+    scores = pd.read_csv(RESULTS_DIR / f"oe_scores{suffix}.csv")
     eligible = set(scores[~scores.match_correct & scores.nonempty].question_id)
 
-    with open(JUDGE_PATH, encoding="utf-8") as f:
+    with open(RESULTS_DIR / f"oe_judge{suffix}.jsonl", encoding="utf-8") as f:
         rows = [json.loads(line) for line in f if line.strip()]
     judged = {r["question_id"] for r in rows}
 

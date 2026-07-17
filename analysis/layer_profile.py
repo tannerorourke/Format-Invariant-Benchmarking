@@ -3,15 +3,15 @@
 Consumes the per-layer score matrices saved by metrics/firs.py and plots, for each
 of the three metrics, the across-question mean with an interquartile band at every
 layer. The shaded region marks the depth window used for the per-question scalars —
-the plot exists to justify (or revise) that window (ARCHITECTURE.md section 7,
-decision 3).
+the plot exists to justify (or revise) that window.
 
-Run from the repo root:
+Run from the repo root ('--tag' reads/writes the suffixed artifacts):
 
     uv run python -m analysis.layer_profile
 """
 from __future__ import annotations
 
+import argparse
 from pathlib import Path
 
 import matplotlib
@@ -21,7 +21,6 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 _REPO = Path(__file__).resolve().parent.parent
-LAYERS_PATH = _REPO / "results" / "firs_layers.npz"
 FIGURES_DIR = _REPO / "analysis" / "figures"
 
 SERIES = (
@@ -32,7 +31,13 @@ SERIES = (
 
 
 def main() -> None:
-    data = np.load(LAYERS_PATH, allow_pickle=False)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--tag", default="",
+                        help="artifact name suffix, e.g. '5shot'")
+    args = parser.parse_args()
+    suffix = f"_{args.tag}" if args.tag else ""
+
+    data = np.load(_REPO / "results" / f"firs_layers{suffix}.npz", allow_pickle=False)
     window = data["window_layers"]
     lo_frac, hi_frac = data["window_fractions"]
     n_layers = data[SERIES[0][0]].shape[1]
@@ -56,7 +61,7 @@ def main() -> None:
     ax.grid(alpha=0.3)
 
     FIGURES_DIR.mkdir(exist_ok=True)
-    out = FIGURES_DIR / "layer_profile.png"
+    out = FIGURES_DIR / f"layer_profile{suffix}.png"
     fig.tight_layout()
     fig.savefig(out, dpi=150)
     print(f"saved -> {out}")
