@@ -235,7 +235,6 @@ def behavioral_summary(records: List[PromptRecord], model_name: str) -> dict:
     summary["oe"] = {
         "n": len(oe_rows),
         "n_nonempty": sum(bool(r.model_answer) for r in oe_rows),
-        "note": "oe correctness scoring runs in metrics.oe_scoring",
     }
     return summary
 

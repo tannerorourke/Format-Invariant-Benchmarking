@@ -40,7 +40,6 @@
   },
   "oe": {
     "n": 500,
-    "n_nonempty": 195,
-    "note": "oe correctness scoring is Checkpoint 5"
+    "n_nonempty": 479
   }
 }

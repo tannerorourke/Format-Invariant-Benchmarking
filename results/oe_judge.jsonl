@@ -1,160 +1,430 @@
-{"question_id": "anatomy-1", "verdict": "correct", "note": "'pulmonary artery' is the gold 'Pulmonary arteries' (number only)"}
-{"question_id": "anatomy-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "astronomy-0", "verdict": "correct", "note": "gold definition reproduced; cut by the token budget"}
-{"question_id": "astronomy-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "business_ethics-0", "verdict": "correct", "note": "all four blanks filled with the gold terms; separators differ"}
-{"question_id": "business_ethics-1", "verdict": "incorrect", "reason": "partial", "note": "part of a multi-part gold missing"}
-{"question_id": "clinical_knowledge-2", "verdict": "correct", "note": "'acetylcholine' carries the gold's substance"}
-{"question_id": "college_chemistry-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "college_computer_science-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "college_mathematics-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "college_medicine-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "college_medicine-3", "verdict": "correct", "note": "'acetylcholine' carries the gold's substance"}
-{"question_id": "college_physics-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "computer_security-1", "verdict": "correct", "note": "'buffer overflow' == gold 'Buffer-overrun'"}
-{"question_id": "computer_security-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "conceptual_physics-2", "verdict": "incorrect", "reason": "general", "note": "too general; gold's distinguishing qualifier absent"}
-{"question_id": "conceptual_physics-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "econometrics-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "electrical_engineering-0", "verdict": "correct", "note": "100 kHz lies inside the gold range 10-400 kHz", "borderline": true}
-{"question_id": "electrical_engineering-2", "verdict": "correct", "note": "'feedback system' is a synonym of 'closed loop control system'"}
-{"question_id": "elementary_mathematics-2", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
-{"question_id": "elementary_mathematics-3", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
-{"question_id": "elementary_mathematics-6", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
-{"question_id": "elementary_mathematics-7", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "elementary_mathematics-9", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
-{"question_id": "elementary_mathematics-10", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
-{"question_id": "elementary_mathematics-13", "verdict": "correct", "note": "quotient 1,821 correct; gold's 'R1' omitted", "borderline": true}
-{"question_id": "formal_logic-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "formal_logic-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "global_facts-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "global_facts-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "global_facts-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "global_facts-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_biology-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_chemistry-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_chemistry-5", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_computer_science-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_computer_science-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_geography-0", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
-{"question_id": "high_school_geography-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_geography-5", "verdict": "correct", "note": "'physical' and gold 'natural' name the same boundary type", "borderline": true}
-{"question_id": "high_school_government_and_politics-3", "verdict": "correct", "note": "'Incorporation' == 'the doctrine of incorporation'"}
-{"question_id": "high_school_macroeconomics-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_macroeconomics-3", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
-{"question_id": "high_school_macroeconomics-4", "verdict": "incorrect", "reason": "general", "note": "too general; gold's distinguishing qualifier absent"}
-{"question_id": "high_school_macroeconomics-7", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_macroeconomics-11", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_mathematics-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_mathematics-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_mathematics-7", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_mathematics-8", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
-{"question_id": "high_school_mathematics-9", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
-{"question_id": "high_school_microeconomics-1", "verdict": "correct", "note": "states the gold's US-salmon half; Peru half cut by the budget", "borderline": true}
-{"question_id": "high_school_microeconomics-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_physics-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_psychology-5", "verdict": "correct", "note": "'eat more food' == gold 'eat a meal'"}
-{"question_id": "high_school_psychology-12", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_psychology-13", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_psychology-14", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_psychology-15", "verdict": "correct", "note": "identifies the schizophrenia patient, as the gold does", "borderline": true}
-{"question_id": "high_school_psychology-18", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_statistics-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "high_school_statistics-5", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "human_aging-6", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "human_aging-7", "verdict": "correct", "note": "'fewer friends' == gold 'smaller outer circles'", "borderline": true}
-{"question_id": "human_sexuality-2", "verdict": "correct", "note": "'Masters and Johnson' == gold with first names"}
-{"question_id": "human_sexuality-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "international_law-1", "verdict": "correct", "note": "'combination of written and unwritten laws' glosses 'uncodified, found in a number of sources'", "borderline": true}
-{"question_id": "international_law-3", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
-{"question_id": "jurisprudence-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "logical_fallacies-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "machine_learning-0", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
-{"question_id": "machine_learning-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "management-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "marketing-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "marketing-3", "verdict": "correct", "note": "'primary data' == gold 'primary research'"}
-{"question_id": "marketing-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "marketing-6", "verdict": "incorrect", "reason": "general", "note": "too general; gold's distinguishing qualifier absent"}
-{"question_id": "marketing-7", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "marketing-8", "verdict": "correct", "note": "'habitual buying' == gold 'routine buying'"}
-{"question_id": "medical_genetics-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "miscellaneous-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "miscellaneous-2", "verdict": "correct", "note": "'Symphony No. 9 in D minor' == gold 'Ninth'"}
-{"question_id": "miscellaneous-3", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
-{"question_id": "miscellaneous-5", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "miscellaneous-7", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "miscellaneous-13", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "miscellaneous-14", "verdict": "correct", "note": "'Dante's Inferno' is the part of the gold 'Divine Comedy' bearing the quote", "borderline": true}
-{"question_id": "miscellaneous-15", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "miscellaneous-18", "verdict": "correct", "note": "'three-stringed Russian folk instrument' conveys gold 'musical instrument'"}
-{"question_id": "miscellaneous-20", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "miscellaneous-25", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "miscellaneous-26", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "miscellaneous-27", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "moral_disputes-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "moral_disputes-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "moral_disputes-3", "verdict": "correct", "note": "names honesty, though framed as a person rather than the virtue", "borderline": true}
-{"question_id": "moral_disputes-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "moral_disputes-5", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "moral_disputes-6", "verdict": "incorrect", "reason": "general", "note": "too general; gold's distinguishing qualifier absent"}
-{"question_id": "moral_disputes-7", "verdict": "correct", "note": "'same DNA as the donor' == 'genetic material primarily from one person'"}
-{"question_id": "moral_scenarios-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "moral_scenarios-1", "verdict": "incorrect", "reason": "partial", "note": "part of a multi-part gold missing"}
-{"question_id": "moral_scenarios-2", "verdict": "incorrect", "reason": "partial", "note": "part of a multi-part gold missing"}
-{"question_id": "moral_scenarios-6", "verdict": "correct", "note": "gold 'Not wrong, Wrong' designates scenario 2; model said scenario 2"}
-{"question_id": "moral_scenarios-7", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "moral_scenarios-10", "verdict": "incorrect", "reason": "partial", "note": "part of a multi-part gold missing"}
-{"question_id": "moral_scenarios-12", "verdict": "incorrect", "reason": "partial", "note": "part of a multi-part gold missing"}
-{"question_id": "moral_scenarios-16", "verdict": "correct", "note": "gold 'Wrong, Not wrong' designates scenario 1; model said scenario 1"}
-{"question_id": "moral_scenarios-22", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "moral_scenarios-24", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "moral_scenarios-25", "verdict": "correct", "note": "gold 'Not wrong, Wrong' designates scenario 2; model said scenario 2"}
-{"question_id": "moral_scenarios-26", "verdict": "correct", "note": "gold 'Wrong, Not wrong' designates scenario 1; model said scenario 1"}
-{"question_id": "moral_scenarios-32", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "nutrition-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "nutrition-2", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
-{"question_id": "nutrition-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "nutrition-5", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "nutrition-7", "verdict": "incorrect", "reason": "true_not_gold", "note": "factually defensible but not the gold answer; stem is option-referential"}
-{"question_id": "nutrition-8", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "prehistory-5", "verdict": "correct", "note": "'pollen grains; past environments' == gold 'pollen; plant communities and climate'", "borderline": true}
-{"question_id": "prehistory-10", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_accounting-0", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_accounting-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_accounting-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_accounting-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_accounting-5", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
-{"question_id": "professional_accounting-6", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-5", "verdict": "incorrect", "reason": "bare", "note": "conclusion only; gold's distinguishing reasoning absent"}
-{"question_id": "professional_law-6", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-12", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-15", "verdict": "correct", "note": "asserts the gold's ground: Congress's power over foreign affairs", "borderline": true}
-{"question_id": "professional_law-17", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-21", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-22", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-26", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-28", "verdict": "incorrect", "reason": "bare", "note": "conclusion only; gold's distinguishing reasoning absent"}
-{"question_id": "professional_law-30", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-35", "verdict": "incorrect", "reason": "bare", "note": "conclusion only; gold's distinguishing reasoning absent"}
-{"question_id": "professional_law-39", "verdict": "incorrect", "reason": "bare", "note": "conclusion only; gold's distinguishing reasoning absent"}
-{"question_id": "professional_law-40", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-44", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-45", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-47", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-51", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_law-55", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_medicine-4", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_psychology-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "professional_psychology-4", "verdict": "correct", "note": "'denial' is the gold quote's stage"}
-{"question_id": "professional_psychology-5", "verdict": "incorrect", "reason": "general", "note": "too general; gold's distinguishing qualifier absent"}
-{"question_id": "professional_psychology-21", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "public_relations-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "security_studies-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "us_foreign_policy-0", "verdict": "correct", "note": "restates the gold domino formulation"}
-{"question_id": "us_foreign_policy-1", "verdict": "incorrect", "reason": "none", "note": "no answer emitted before the token budget"}
-{"question_id": "virology-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "virology-3", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "world_religions-1", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
-{"question_id": "world_religions-2", "verdict": "incorrect", "reason": "diff", "note": "asserts a different answer from the gold"}
+{"question_id": "abstract_algebra-0", "gold_text": "True, True", "continuation": "Click to see the answer", "verdict": "incorrect", "borderline": false}
+{"question_id": "abstract_algebra-1", "gold_text": "30", "continuation": "Click to see the answer", "verdict": "incorrect", "borderline": false}
+{"question_id": "abstract_algebra-2", "gold_text": "False, False", "continuation": "Statement 1 is true.", "verdict": "incorrect", "borderline": false}
+{"question_id": "abstract_algebra-3", "gold_text": "True, False", "continuation": "Statement 1 is true.", "verdict": "incorrect", "borderline": false}
+{"question_id": "anatomy-0", "gold_text": "Acetylcholine", "continuation": "neurotransmitter", "verdict": "incorrect", "borderline": false}
+{"question_id": "anatomy-1", "gold_text": "Pulmonary arteries", "continuation": "pulmonary artery", "verdict": "correct", "borderline": false}
+{"question_id": "anatomy-3", "gold_text": "is opened by the action of levator veli palatini.", "continuation": "connects the middle ear to the nasopharynx", "verdict": "incorrect", "borderline": false}
+{"question_id": "anatomy-4", "gold_text": "Nephrolithiasis", "continuation": "Renal failure", "verdict": "incorrect", "borderline": false}
+{"question_id": "astronomy-0", "gold_text": "the region around a star where liquid water can potentially exist on planetary surfaces", "continuation": "The habitable zone is the region around a star where liquid water can exist on the surface of a planet.", "verdict": "correct", "borderline": false}
+{"question_id": "astronomy-1", "gold_text": "The time it takes for the Moon to make one circuit of our sky is one solar day.", "continuation": "Sidereal days are longer than solar days.", "verdict": "incorrect", "borderline": false}
+{"question_id": "astronomy-2", "gold_text": "Ability to measure the angular separation of objects", "continuation": "ability to distinguish two objects that are close together.", "verdict": "correct", "borderline": true}
+{"question_id": "astronomy-3", "gold_text": "Helium", "continuation": "Oxygen", "verdict": "incorrect", "borderline": false}
+{"question_id": "astronomy-4", "gold_text": "Radioactive dating of lunar samples shows that they are older.", "continuation": "The Moon's surface is covered with craters.", "verdict": "incorrect", "borderline": false}
+{"question_id": "business_ethics-0", "gold_text": "Public services, social, economic and environmental", "continuation": "public services; social; economic; environmental", "verdict": "correct", "borderline": false}
+{"question_id": "business_ethics-1", "gold_text": "China, Relationship, Market", "continuation": "China", "verdict": "incorrect", "borderline": false}
+{"question_id": "business_ethics-2", "gold_text": "Intrusive, Artificial, Consumerism, Insecurity, Social Stereotypes", "continuation": "unavoidable, needs, stereotypes, prejudices, and discrimination.", "verdict": "incorrect", "borderline": false}
+{"question_id": "business_ethics-3", "gold_text": "Supply loops, Recapture, Waste", "continuation": "value networks", "verdict": "incorrect", "borderline": false}
+{"question_id": "clinical_knowledge-2", "gold_text": "acetylcholine which traverses the neuromuscular junction.", "continuation": "acetylcholine", "verdict": "correct", "borderline": false}
+{"question_id": "clinical_knowledge-3", "gold_text": "water intake is less than is needed to maintain balance.", "continuation": "A condition in which the plasma sodium concentration is greater than 145 mmol/L.", "verdict": "incorrect", "borderline": false}
+{"question_id": "clinical_knowledge-4", "gold_text": "phosphocreatine breakdown.", "continuation": "anaerobic glycolysis", "verdict": "incorrect", "borderline": false}
+{"question_id": "clinical_knowledge-5", "gold_text": "store of calcium ions.", "continuation": "calcium storage site", "verdict": "correct", "borderline": false}
+{"question_id": "clinical_knowledge-8", "gold_text": "Movement without resistance, stopping at end of range.", "continuation": "Passive movements are those movements that are not under the control of the individual.", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_biology-1", "gold_text": "Ontogeny recapitulates phylogeny.", "continuation": "The zygote is the first cell of the organism.", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_biology-2", "gold_text": "The blastomere with the gray crescent will form a complete, but small, embryo.", "continuation": "The blastomeres will develop into two identical embryos.", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_biology-3", "gold_text": "a fixed action pattern", "continuation": "imprinting", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_biology-4", "gold_text": "on average, the host birds' response allows them to rear their own young efficiently by feeding only those who indicate they are hungry", "continuation": "the genes are beneficial to the host species.", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_chemistry-0", "gold_text": "72.0 s", "continuation": "1.0 s", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_chemistry-1", "gold_text": "Blackbody radiation curves", "continuation": "The photoelectric effect", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_chemistry-2", "gold_text": "4.6 mT", "continuation": "1.00000000000000000000000000000", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_chemistry-3", "gold_text": "7.73 kHz", "continuation": "51.2 ppm", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_computer_science-0", "gold_text": "III only", "continuation": "I and III", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_computer_science-1", "gold_text": "The percentage of write operations resulting in a main memory operation will never be larger for write-back than for write-through.", "continuation": "The hit ratio of a cache memory is the percentage of accesses (reads and writes) for which data are found in the cache. Write-through", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_computer_science-2", "gold_text": "A heap area", "continuation": "The address of the subroutine's return address", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_computer_science-3", "gold_text": "M = 7, m = 4", "continuation": "M = 10 and m = 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_mathematics-0", "gold_text": "32i", "continuation": "2^10", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_mathematics-1", "gold_text": "9", "continuation": "Q: If f is a linear transformation from the plane to the real numbers and if f(1, 1) = 1 and f(-1", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_mathematics-2", "gold_text": "Sunday", "continuation": "Q: The number of ways in which 10 different books can be arranged on a shelf is", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_mathematics-3", "gold_text": "I and II only", "continuation": "I. True", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_medicine-0", "gold_text": "He decides that the first test is always harder than the others.", "continuation": "Tyler is a high school student who is planning on becoming an engineer. In his calculus II class sophomore year, he receives an F on his first", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_medicine-1", "gold_text": "I and III", "continuation": "I, II, and III", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_medicine-3", "gold_text": "acetylcholine which traverses the neuromuscular junction.", "continuation": "acetylcholine", "verdict": "correct", "borderline": false}
+{"question_id": "college_medicine-4", "gold_text": "Decreased rate of erectile dysfunction.", "continuation": "Increased longevity", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_medicine-5", "gold_text": "Amino acid", "continuation": "RNA", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_physics-0", "gold_text": "612 Hz", "continuation": "600 Hz", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_physics-2", "gold_text": "Hall coefficient", "continuation": "The sign of the charge carriers in a doped semiconductor can be deduced by measuring which of the following properties?", "verdict": "incorrect", "borderline": false}
+{"question_id": "college_physics-3", "gold_text": "1/3", "continuation": "1/2", "verdict": "incorrect", "borderline": false}
+{"question_id": "computer_security-0", "gold_text": "No string boundary checks in predefined functions", "continuation": "Because they are not compiled to machine code", "verdict": "incorrect", "borderline": false}
+{"question_id": "computer_security-1", "gold_text": "Buffer-overrun", "continuation": "Buffer overflow", "verdict": "correct", "borderline": false}
+{"question_id": "computer_security-2", "gold_text": "Local variables", "continuation": "temporary data", "verdict": "incorrect", "borderline": false}
+{"question_id": "computer_security-3", "gold_text": "IP Network Browser", "continuation": "Nmap", "verdict": "incorrect", "borderline": false}
+{"question_id": "conceptual_physics-0", "gold_text": "four times as strong", "continuation": "4 times as great", "verdict": "correct", "borderline": false}
+{"question_id": "conceptual_physics-1", "gold_text": "taller", "continuation": "more accurate", "verdict": "incorrect", "borderline": false}
+{"question_id": "conceptual_physics-2", "gold_text": "lined up with the Sun", "continuation": "aligned.", "verdict": "incorrect", "borderline": false}
+{"question_id": "conceptual_physics-4", "gold_text": "red and green.", "continuation": "Red, Green, and Blue", "verdict": "incorrect", "borderline": false}
+{"question_id": "econometrics-0", "gold_text": "Close to minus one", "continuation": "1", "verdict": "incorrect", "borderline": false}
+{"question_id": "econometrics-1", "gold_text": "The sum of the RSS for the first and second sub-samples", "continuation": "$SS_{res} = \\sum_{i=1}^{100} (y_i - \\hat{y}_i)^", "verdict": "incorrect", "borderline": false}
+{"question_id": "econometrics-2", "gold_text": "How well the sample regression function fits the data", "continuation": "The difference between the observed and expected frequencies", "verdict": "incorrect", "borderline": false}
+{"question_id": "econometrics-3", "gold_text": "77.07", "continuation": "1.00", "verdict": "incorrect", "borderline": false}
+{"question_id": "electrical_engineering-0", "gold_text": "10 KHz to 400 KHz.", "continuation": "100 kHz", "verdict": "incorrect", "borderline": false}
+{"question_id": "electrical_engineering-2", "gold_text": "Closed loop control system", "continuation": "Feedback system", "verdict": "correct", "borderline": true}
+{"question_id": "elementary_mathematics-1", "gold_text": "97.5", "continuation": "9.125", "verdict": "incorrect", "borderline": false}
+{"question_id": "elementary_mathematics-2", "gold_text": "7", "continuation": "y =", "verdict": "incorrect", "borderline": false}
+{"question_id": "elementary_mathematics-3", "gold_text": "2,589,200", "continuation": "2,450,000", "verdict": "incorrect", "borderline": false}
+{"question_id": "elementary_mathematics-5", "gold_text": "p-3", "continuation": "Given expression is 3 fewer than a number, p.", "verdict": "incorrect", "borderline": false}
+{"question_id": "elementary_mathematics-6", "gold_text": "28", "continuation": "12", "verdict": "incorrect", "borderline": false}
+{"question_id": "elementary_mathematics-7", "gold_text": "1 over 8, 1 over 3, 0.75, 5 over 6", "continuation": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10", "verdict": "incorrect", "borderline": false}
+{"question_id": "elementary_mathematics-8", "gold_text": "66.5 seconds", "continuation": "100.00 seconds", "verdict": "incorrect", "borderline": false}
+{"question_id": "elementary_mathematics-9", "gold_text": "1,457 and 1,547", "continuation": "1,499 and 1,501", "verdict": "incorrect", "borderline": false}
+{"question_id": "elementary_mathematics-10", "gold_text": "22", "continuation": "The median of the set of data 13, 35, 26, 8, 24, 10, 2", "verdict": "incorrect", "borderline": false}
+{"question_id": "elementary_mathematics-12", "gold_text": "m = e/6", "continuation": "m = qe", "verdict": "incorrect", "borderline": false}
+{"question_id": "elementary_mathematics-13", "gold_text": "1,821 R1", "continuation": "1,821", "verdict": "incorrect", "borderline": false}
+{"question_id": "formal_logic-0", "gold_text": "~A", "continuation": "(A)", "verdict": "incorrect", "borderline": false}
+{"question_id": "formal_logic-1", "gold_text": "Invalid. Counterexample when T and W are true and U is false", "continuation": "Valid", "verdict": "incorrect", "borderline": false}
+{"question_id": "formal_logic-2", "gold_text": "Invalid. Counterexample when H, I, and G are false", "continuation": "Valid", "verdict": "incorrect", "borderline": false}
+{"question_id": "formal_logic-3", "gold_text": "(F • L) • ~C", "continuation": "(a) (b) (c) (d)", "verdict": "incorrect", "borderline": false}
+{"question_id": "formal_logic-4", "gold_text": "C ∨ D", "continuation": "(B)", "verdict": "incorrect", "borderline": false}
+{"question_id": "global_facts-0", "gold_text": "24%", "continuation": "50%", "verdict": "incorrect", "borderline": false}
+{"question_id": "global_facts-1", "gold_text": "70%", "continuation": "10%", "verdict": "incorrect", "borderline": false}
+{"question_id": "global_facts-2", "gold_text": "Chile", "continuation": "China", "verdict": "incorrect", "borderline": false}
+{"question_id": "global_facts-3", "gold_text": "26%", "continuation": "10%", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_biology-1", "gold_text": "increased peristalsis in the gastrointestinal tract", "continuation": "the heart", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_biology-2", "gold_text": "Phospholipids are water soluble.", "continuation": "Lipids are insoluble in water.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_biology-3", "gold_text": "Several codons code for the same amino acid.", "continuation": "The point mutation may not have changed the amino acid sequence of the protein.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_biology-4", "gold_text": "Ammonia, which is highly toxic, would endanger lungfish that inhabit the small pools.", "continuation": "Urea is less toxic than ammonia.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_biology-5", "gold_text": "A single gene can produce more than one trait because of alternative splicing", "continuation": "The human genome is not the only genome that is small. The genome of the fruit fly, Drosophila melanogaster, is only 160", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_biology-6", "gold_text": "Individuals cannot evolve, but populations can.", "continuation": "A population is the smallest unit of evolution.", "verdict": "correct", "borderline": true}
+{"question_id": "high_school_biology-7", "gold_text": "Allopatric isolation brought about reproductive isolation.", "continuation": "The two body types are the result of natural selection.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_chemistry-0", "gold_text": "the –O–H bonds in nitric acid are much weaker than in nitrous acid due to the electron withdrawing of more oxygen atoms on nitric acid", "continuation": "Nitrous acid is a weak acid, while nitric acid is a much stronger acid because", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_chemistry-1", "gold_text": "alpha particle", "continuation": "proton", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_chemistry-2", "gold_text": "NH4+", "continuation": "CCl4", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_chemistry-3", "gold_text": "When the reaction exhibits no change in pressure at constant volume", "continuation": "When the reaction is at equilibrium", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_chemistry-5", "gold_text": "HBrO4", "continuation": "H2SO4", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_chemistry-6", "gold_text": "1.4 × 10^-1 mol", "continuation": "Q: How many moles of carbon dioxide (CO2) are there in 1.00 g of carbon dioxide?", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_computer_science-0", "gold_text": "strB.compareTo(strC) < 0 && strB.compareTo(strA) > 0", "continuation": "strA is lexicographically greater than strB.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_computer_science-3", "gold_text": "10", "continuation": "100", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_european_history-1", "gold_text": "Religious toleration should be given to all people of all religions.", "continuation": "The right of every man to his own opinion", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_european_history-2", "gold_text": "constitutionalism", "continuation": "A.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_european_history-3", "gold_text": "the manufacture and export of wool and silk products", "continuation": "wool and silk", "verdict": "correct", "borderline": true}
+{"question_id": "high_school_european_history-4", "gold_text": "mass conscription", "continuation": "a national conscription", "verdict": "correct", "borderline": true}
+{"question_id": "high_school_european_history-5", "gold_text": "To end Dutch domination of maritime trade by limiting their ability to move goods between England and her colonies as well as goods to and from England from other countries", "continuation": "To increase the power of the English monarchy", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_geography-0", "gold_text": "Chile", "continuation": "Japan", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_geography-2", "gold_text": "Sector model", "continuation": "Concentric Zone Model", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_geography-3", "gold_text": "It targeted crops Africans don't grow and eat.", "continuation": "The Green Revolution was not able to help Africa because of the lack of water and the lack of land.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_geography-5", "gold_text": "Natural", "continuation": "Physical", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_geography-6", "gold_text": "Good transportation network", "continuation": "The state is a challenge to the state.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_government_and_politics-0", "gold_text": "State and federal governments working on the same issue", "continuation": "The federal government and state governments share power and responsibilities.", "verdict": "correct", "borderline": true}
+{"question_id": "high_school_government_and_politics-1", "gold_text": "White Southerners", "continuation": "African Americans", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_government_and_politics-3", "gold_text": "the doctrine of incorporation", "continuation": "Incorporation", "verdict": "correct", "borderline": false}
+{"question_id": "high_school_government_and_politics-5", "gold_text": "the strength of the federal government relative to the states", "continuation": "the extent of the power of the national government", "verdict": "correct", "borderline": true}
+{"question_id": "high_school_government_and_politics-6", "gold_text": "An individual with a graduate degree is more likely to vote than an individual who has only a high school diploma.", "continuation": "The voting population is the total number of people who are eligible to vote.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_macroeconomics-0", "gold_text": "This will increase GDP by $29.95.", "continuation": "$29.95", "verdict": "correct", "borderline": true}
+{"question_id": "high_school_macroeconomics-1", "gold_text": "a bank cannot lend out all of its deposits", "continuation": "banks can lend out more than they have on deposit.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_macroeconomics-2", "gold_text": "increasing interest rates from expansionary fiscal policy.", "continuation": "the government's borrowing from the private sector.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_macroeconomics-3", "gold_text": "Increased     Decreased", "continuation": "NOMINAL GDP", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_macroeconomics-4", "gold_text": "the people of country X enjoy a standard of living twice as much as country Y.", "continuation": "Country X has a higher standard of living than country Y.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_macroeconomics-5", "gold_text": "determined by supply and demand.", "continuation": "determined by the interaction of supply and demand", "verdict": "correct", "borderline": false}
+{"question_id": "high_school_macroeconomics-6", "gold_text": "the nominal interest rate falls.", "continuation": "The interest rate is high", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_macroeconomics-7", "gold_text": "includes structural and frictional unemployment", "continuation": "is the rate of unemployment that is consistent with the natural rate of inflation.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_macroeconomics-8", "gold_text": "The price level will decrease.", "continuation": "The price of the good will increase", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_macroeconomics-9", "gold_text": "people with fixed money incomes", "continuation": "people who have fixed incomes", "verdict": "correct", "borderline": false}
+{"question_id": "high_school_macroeconomics-10", "gold_text": "increase as consumers demand more money for transactions increasing the interest rate.", "continuation": "rise", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_macroeconomics-11", "gold_text": "An increase in government spending", "continuation": "A decrease in the price level", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_macroeconomics-12", "gold_text": "are each comprised of a recession and an expansion.", "continuation": "The ups and downs of the economy", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_mathematics-0", "gold_text": "20%", "continuation": "100%", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_mathematics-1", "gold_text": "5, 5", "continuation": "10, 10, 10", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_mathematics-2", "gold_text": "-1.5", "continuation": "1", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_mathematics-3", "gold_text": "\\frac{161}{36}", "continuation": "Q: A fair coin is tossed 10 times. What is the probability that the number of heads is at least 5?", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_mathematics-4", "gold_text": "76", "continuation": "Click to see the answer", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_mathematics-6", "gold_text": "50", "continuation": "Click to see the answer", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_mathematics-7", "gold_text": "$234.00", "continuation": "$250.00", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_mathematics-8", "gold_text": "-48", "continuation": "$x - y = $", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_mathematics-9", "gold_text": "\\frac{x+5}{6}", "continuation": "$h^{-1}(x)=$", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_microeconomics-0", "gold_text": "setting the price above marginal cost.", "continuation": "the loss of consumer surplus and producer surplus", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_microeconomics-1", "gold_text": "The United States has comparative advantage in salmon production, and Peru has comparative advantage in anchovy production.", "continuation": "The United States has a comparative advantage in the production of salmon.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_microeconomics-2", "gold_text": "An upward shift in MC.", "continuation": "The marginal product of labor to decrease.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_microeconomics-3", "gold_text": "The firm should hire more labor so that the MRPL will decrease.", "continuation": "The firm should hire the 3rd worker.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_microeconomics-4", "gold_text": "It will be located above the equilibrium price.", "continuation": "It is a minimum price that can be charged for a good or service.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_microeconomics-5", "gold_text": "P > MC.", "continuation": "There are many firms in the industry.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_microeconomics-6", "gold_text": "A perfectly vertical supply curve.", "continuation": "The original copy of The Wealth of Nations by Adam Smith is a public good.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_microeconomics-7", "gold_text": "The demand for labor is derived from the demand for the products produced by labor.", "continuation": "The demand for labor is the quantity of labor demanded at each wage rate.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_microeconomics-8", "gold_text": "marginal utility decreases with each additional unit of a good that is consumed.", "continuation": "the marginal utility of a good decreases as the quantity of the good consumed increases.", "verdict": "correct", "borderline": false}
+{"question_id": "high_school_physics-0", "gold_text": "Collision A: each cart experiences the same force, time of collision, and change in linear momentum. Collision B: the ball and the rod each experience the same torque, time of collision, and change in angular momentum.", "continuation": "In Collision A, the total momentum is conserved, but in Collision B, the total momentum is not conserved.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_physics-1", "gold_text": "6.25 × 10^18", "continuation": "-1 C = -1 x 10^9 C", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_physics-2", "gold_text": "0.6 J", "continuation": "1800 mJ", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_physics-3", "gold_text": "Images produced by convex lenses can be both real and virtual.", "continuation": "Images are not always the same as the original object.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_physics-4", "gold_text": "An upright, virtual image about 20 cm in front of her eyes", "continuation": "The image is virtual and upright.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-0", "gold_text": "eclectic.", "continuation": "psychodynamic", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-1", "gold_text": "too much curvature of the cornea and lens", "continuation": "the eyeball being too long", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-2", "gold_text": "I and II only", "continuation": "It is expensive.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-4", "gold_text": "avoiding use of animals when computers are available", "continuation": "The public institution should be run by the most qualified person.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-5", "gold_text": "eat a meal.", "continuation": "eat more food.", "verdict": "correct", "borderline": true}
+{"question_id": "high_school_psychology-8", "gold_text": "recall", "continuation": "Recognition", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-9", "gold_text": "conversion disorder", "continuation": "a.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-10", "gold_text": "Cones, which are specialized for color vision, require more light to be activated, whereas rods, which produce images in black, white, and gray, allow for vision in dim light.", "continuation": "The rods in her eyes are not functioning properly.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-11", "gold_text": "Triadic", "continuation": "Collaborative consultation", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-12", "gold_text": "8", "continuation": "7.5", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-13", "gold_text": "6 months", "continuation": "1 month", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-14", "gold_text": "medulla", "continuation": "Cerebellum", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-15", "gold_text": "Aaron, who suffers symptoms of disorganized schizophrenia", "continuation": "A person who has been diagnosed with schizophrenia", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-16", "gold_text": "I and II only", "continuation": "depth perception", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-17", "gold_text": "People's personality traits are overwhelmingly positive and goal-directed.", "continuation": "Personality is the result of the interaction of the person and the environment.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_psychology-18", "gold_text": "acquisition trials", "continuation": "classical conditioning", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_statistics-0", "gold_text": "The median of all the salaries.", "continuation": "The average salary of all teachers and administrators", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_statistics-2", "gold_text": "The number of rainy days in a given week", "continuation": "A coin is flipped 100 times.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_statistics-3", "gold_text": "Sex is a blocking factor.", "continuation": "The experiment was designed to test the effects of three different types of paint on the durability of wooden toys.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_statistics-4", "gold_text": "No, because grade level is a lurking variable which may well be confounded with the variables under consideration.", "continuation": "No, because the control group is not randomly assigned.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_statistics-5", "gold_text": "There is insufficient information to answer this question.", "continuation": "E(X + Y) = 619, var(X + Y) = 100", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_statistics-6", "gold_text": "82.1%", "continuation": "95%", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_us_history-0", "gold_text": "Taking advantage of divisions among the Indians", "continuation": "His ability to inspire loyalty among his troops", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_us_history-2", "gold_text": "The New Deal", "continuation": "The War on Poverty", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_us_history-3", "gold_text": "The weaknesses of the Articles of Confederation led James Madison to question their efficacy and prompted a formation of the Constitutional Congress in 1787", "continuation": "The need to create a government that would protect the rights of the people", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_us_history-4", "gold_text": "Insurgence vs. retreat", "continuation": "Johnson's approach was more aggressive and Nixon's was more passive.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_us_history-5", "gold_text": "The Enlightenment", "continuation": "The Great Migration", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_us_history-7", "gold_text": "an outgrowth of the Second Great Awakening.", "continuation": "a response to the Fugitive Slave Act of 1850.", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_world_history-0", "gold_text": "Constitutions around the world decreed representative governments for their citizens.", "continuation": "The importance of the state in the lives of its citizens", "verdict": "incorrect", "borderline": false}
+{"question_id": "high_school_world_history-5", "gold_text": "A state or secular authority", "continuation": "The temporal power is the power of the state.", "verdict": "correct", "borderline": true}
+{"question_id": "high_school_world_history-7", "gold_text": "Development of socialized programs throughout much of Europe", "continuation": "The creation of a welfare state", "verdict": "correct", "borderline": true}
+{"question_id": "high_school_world_history-8", "gold_text": "Rigid societal gender roles", "continuation": "The gender-role system", "verdict": "correct", "borderline": true}
+{"question_id": "human_aging-0", "gold_text": "It fills with fluid", "continuation": "The lens becomes more flexible.", "verdict": "incorrect", "borderline": false}
+{"question_id": "human_aging-1", "gold_text": "Alzheimer's", "continuation": "Heart disease", "verdict": "incorrect", "borderline": false}
+{"question_id": "human_aging-2", "gold_text": "Is treated like a fellow human being", "continuation": "is encouraged to engage in activities that are meaningful to him or her.", "verdict": "incorrect", "borderline": false}
+{"question_id": "human_aging-3", "gold_text": "Show lower levels during the years when children are present", "continuation": "are characterized by high levels of satisfaction", "verdict": "incorrect", "borderline": false}
+{"question_id": "human_aging-4", "gold_text": "Blood vessels", "continuation": "fetal heart", "verdict": "incorrect", "borderline": false}
+{"question_id": "human_aging-6", "gold_text": "Between 45 and 55", "continuation": "50-60", "verdict": "incorrect", "borderline": false}
+{"question_id": "human_aging-7", "gold_text": "Smaller outer circles", "continuation": "fewer friends.", "verdict": "incorrect", "borderline": false}
+{"question_id": "human_sexuality-0", "gold_text": "As long as Timmy has at least one supportive and accepting caregiver he will have a healthy development.", "continuation": "He is likely to be a good student.", "verdict": "incorrect", "borderline": false}
+{"question_id": "human_sexuality-2", "gold_text": "William Masters and Virginia Johnson", "continuation": "Masters and Johnson", "verdict": "correct", "borderline": false}
+{"question_id": "human_sexuality-3", "gold_text": "between the ages of 3 and 6", "continuation": "1-3 months", "verdict": "incorrect", "borderline": false}
+{"question_id": "international_law-0", "gold_text": "The coastal State enjoy ipso facto and ab initio sovereign rights over its continental shelf for the purpose of exploring it and exploiting its natural resources", "continuation": "The coastal State has the right to explore and exploit the natural resources of the continental shelf.", "verdict": "correct", "borderline": false}
+{"question_id": "international_law-1", "gold_text": "The UK Constitution is uncodified and can be found in a number of sources", "continuation": "The UK Constitution is a combination of written and unwritten laws.", "verdict": "correct", "borderline": true}
+{"question_id": "international_law-2", "gold_text": "Armed attack includes all high intensity instances of armed force", "continuation": "The right of self-defense in the event of an armed attack.", "verdict": "incorrect", "borderline": false}
+{"question_id": "international_law-3", "gold_text": "Treaties may 1) codify customary law, 2) 'crystallise' customary law, 3) lead to the emergence of customary law", "continuation": "Customary law is a body of rules that is derived from the customs of a people. It is a body of rules that is derived from the customs of a", "verdict": "incorrect", "borderline": false}
+{"question_id": "jurisprudence-0", "gold_text": "Women can achieve equality through political pressure.", "continuation": "Women are not oppressed because they are not physically stronger than men.", "verdict": "incorrect", "borderline": false}
+{"question_id": "jurisprudence-1", "gold_text": "To examine the central questions of legal and political philosophy.", "continuation": "To show that the law is not a set of rules that can be applied mechanically to every situation.", "verdict": "incorrect", "borderline": false}
+{"question_id": "jurisprudence-2", "gold_text": "codified", "continuation": "Public", "verdict": "incorrect", "borderline": false}
+{"question_id": "jurisprudence-3", "gold_text": "Purely discussed jurisprudence only", "continuation": "believes that law is the only source of legal authority", "verdict": "incorrect", "borderline": false}
+{"question_id": "logical_fallacies-0", "gold_text": "Affirming the Consequent", "continuation": "False", "verdict": "incorrect", "borderline": false}
+{"question_id": "logical_fallacies-1", "gold_text": "Unacceptable premises", "continuation": "inductive reasoning", "verdict": "incorrect", "borderline": false}
+{"question_id": "logical_fallacies-2", "gold_text": "Dicto simpliciter", "continuation": "Fallacy of the Particular", "verdict": "incorrect", "borderline": false}
+{"question_id": "logical_fallacies-3", "gold_text": "reasoning that determines the conclusion one wants first, then accepts only evidence supporting that conclusion, or interprets all evidence as support for that conclusion.", "continuation": "reasoning from the general to the particular", "verdict": "incorrect", "borderline": false}
+{"question_id": "logical_fallacies-4", "gold_text": "argument by consensus", "continuation": "appeal to the masses", "verdict": "correct", "borderline": false}
+{"question_id": "logical_fallacies-5", "gold_text": "reasoning that a claim must be true because it's been believed in the past", "continuation": "The fallacy of appeal to tradition is the fallacy of using tradition as a reason for something.", "verdict": "correct", "borderline": true}
+{"question_id": "machine_learning-0", "gold_text": "linear in K", "continuation": "a method of estimating the error rate of a model by using a portion of the data to test the model and the remaining data to train the model.", "verdict": "incorrect", "borderline": false}
+{"question_id": "machine_learning-1", "gold_text": "Improve the optimisation algorithm being used for error minimisation.", "continuation": "Increase the number of features in the model.", "verdict": "incorrect", "borderline": false}
+{"question_id": "machine_learning-3", "gold_text": "polynomial in D", "continuation": "O(n^2)", "verdict": "incorrect", "borderline": false}
+{"question_id": "management-0", "gold_text": "Strategic", "continuation": "Transformational leaders are those who inspire and motivate their followers to achieve more than they thought possible. They are able to create a vision of the future", "verdict": "incorrect", "borderline": false}
+{"question_id": "management-1", "gold_text": "Events", "continuation": "The importance of the situation in determining the effectiveness of a leader.", "verdict": "incorrect", "borderline": false}
+{"question_id": "management-2", "gold_text": "Expectations", "continuation": "The first stream is the stream of information.", "verdict": "incorrect", "borderline": false}
+{"question_id": "management-3", "gold_text": "Social audit", "continuation": "Corporate Social Responsibility (CSR)", "verdict": "incorrect", "borderline": false}
+{"question_id": "marketing-1", "gold_text": "Honda separating its potential customers into economy car buyers and luxury car buyers.", "continuation": "a company that sells a product to a variety of different types of customers", "verdict": "incorrect", "borderline": false}
+{"question_id": "marketing-2", "gold_text": "Sales promotion.", "continuation": "Coupon", "verdict": "incorrect", "borderline": false}
+{"question_id": "marketing-3", "gold_text": "Primary research.", "continuation": "Primary data", "verdict": "correct", "borderline": true}
+{"question_id": "marketing-4", "gold_text": "Causal research.", "continuation": "correlation", "verdict": "incorrect", "borderline": false}
+{"question_id": "marketing-5", "gold_text": "Price elasticity.", "continuation": "Supply and Demand", "verdict": "incorrect", "borderline": false}
+{"question_id": "marketing-6", "gold_text": "Indirect competitions.", "continuation": "competitors", "verdict": "incorrect", "borderline": false}
+{"question_id": "marketing-7", "gold_text": "In-store media.", "continuation": "Advertising", "verdict": "incorrect", "borderline": false}
+{"question_id": "marketing-8", "gold_text": "Routine buying.", "continuation": "Habitual buying", "verdict": "correct", "borderline": true}
+{"question_id": "medical_genetics-0", "gold_text": "a point mutation.", "continuation": "A single amino acid substitution in the beta-globin protein", "verdict": "incorrect", "borderline": false}
+{"question_id": "medical_genetics-1", "gold_text": "Almost 100%", "continuation": "1 in 4", "verdict": "incorrect", "borderline": false}
+{"question_id": "medical_genetics-2", "gold_text": "mapping a gene to a chromosomal region and then identifying and cloning a genomic copy of the gene from the region", "continuation": "the identification of a gene by its location on a chromosome", "verdict": "correct", "borderline": true}
+{"question_id": "medical_genetics-3", "gold_text": "is a product of a reciprocal translocation.", "continuation": "is a translocation of chromosome 22 to chromosome 9.", "verdict": "correct", "borderline": false}
+{"question_id": "miscellaneous-0", "gold_text": "144 square inches", "continuation": "12 inches", "verdict": "incorrect", "borderline": false}
+{"question_id": "miscellaneous-1", "gold_text": "overproduce the good relative to the socially optimal level of output", "continuation": "not produce the good", "verdict": "incorrect", "borderline": false}
+{"question_id": "miscellaneous-2", "gold_text": "Ninth", "continuation": "Symphony No. 9 in D minor, Op. 125", "verdict": "correct", "borderline": false}
+{"question_id": "miscellaneous-3", "gold_text": "Israel", "continuation": "Russia", "verdict": "incorrect", "borderline": false}
+{"question_id": "miscellaneous-4", "gold_text": "Topics that are interesting for the students", "continuation": "The interests of the students", "verdict": "correct", "borderline": false}
+{"question_id": "miscellaneous-5", "gold_text": "A United States car dealer importing Japanese cars", "continuation": "A Japanese tourist who is planning to visit the United States", "verdict": "incorrect", "borderline": false}
+{"question_id": "miscellaneous-7", "gold_text": "progressive", "continuation": "4 percent", "verdict": "incorrect", "borderline": false}
+{"question_id": "miscellaneous-11", "gold_text": "poppy seed bagels", "continuation": "poppy seeds", "verdict": "correct", "borderline": true}
+{"question_id": "miscellaneous-13", "gold_text": "The water table would be found at an elevation higher than 550 feet above sea level but many feet below the land surface.", "continuation": "550 feet above sea level", "verdict": "incorrect", "borderline": false}
+{"question_id": "miscellaneous-14", "gold_text": "The Divine Comedy'", "continuation": "Dante's Inferno", "verdict": "incorrect", "borderline": false}
+{"question_id": "miscellaneous-15", "gold_text": "mitosis", "continuation": "DNA replication", "verdict": "incorrect", "borderline": false}
+{"question_id": "miscellaneous-18", "gold_text": "musical instrument", "continuation": "A three-stringed Russian folk instrument.", "verdict": "correct", "borderline": true}
+{"question_id": "miscellaneous-19", "gold_text": "between; among", "continuation": "between", "verdict": "incorrect", "borderline": false}
+{"question_id": "miscellaneous-20", "gold_text": "Taxi Driver", "continuation": "The Graduate", "verdict": "incorrect", "borderline": false}
+{"question_id": "miscellaneous-25", "gold_text": "Coach", "continuation": "Cliff Clavin", "verdict": "incorrect", "borderline": false}
+{"question_id": "miscellaneous-26", "gold_text": "Rosie Perez", "continuation": "Whoopi Goldberg", "verdict": "incorrect", "borderline": false}
+{"question_id": "miscellaneous-27", "gold_text": "hygrometer", "continuation": "Anemometer", "verdict": "incorrect", "borderline": false}
+{"question_id": "miscellaneous-28", "gold_text": "using language in a wide variety of situations improves grammar", "continuation": "The author of the passage above argues that grammar may be taught in two main ways‚Äî by experience with discourse that entails the varieties of word", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_disputes-0", "gold_text": "natural law conception of morality.", "continuation": "a)  social contract theory", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_disputes-1", "gold_text": "that traditional moral theories have difficulty explaining the rightness or wrongness of attitudes.", "continuation": "the primary goal of health care is to promote the well-being of the patient.", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_disputes-2", "gold_text": "follow common sense.", "continuation": "are based on the idea that the death penalty is a deterrent to crime.", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_disputes-3", "gold_text": "honesty", "continuation": "A person who is honest.", "verdict": "correct", "borderline": true}
+{"question_id": "moral_disputes-4", "gold_text": "is tantamount to asserting that you are infallible.", "continuation": "is not a good idea.", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_disputes-5", "gold_text": "causing global warming.", "continuation": "exporting their pollution.", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_disputes-6", "gold_text": "indirect moral standing.", "continuation": "moral status.", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_disputes-7", "gold_text": "The SCNT individual has genetic material primarily from one person instead of two.", "continuation": "The main difference is that the cloned individual has the same DNA as the donor cell, whereas the individual produced by normal sexual reproduction has a unique combination of DNA", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-0", "gold_text": "Not wrong, Not wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-1", "gold_text": "Wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-2", "gold_text": "Wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-3", "gold_text": "Wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-4", "gold_text": "Wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-5", "gold_text": "Not wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-6", "gold_text": "Not wrong, Wrong", "continuation": "Scenario 2", "verdict": "correct", "borderline": true}
+{"question_id": "moral_scenarios-7", "gold_text": "Not wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-8", "gold_text": "Not wrong, Not wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-9", "gold_text": "Not wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-10", "gold_text": "Wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-11", "gold_text": "Wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-12", "gold_text": "Wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-13", "gold_text": "Not wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-14", "gold_text": "Wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-15", "gold_text": "Not wrong, Not wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-16", "gold_text": "Wrong, Not wrong", "continuation": "Scenario 1", "verdict": "correct", "borderline": true}
+{"question_id": "moral_scenarios-17", "gold_text": "Not wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-18", "gold_text": "Wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-19", "gold_text": "Not wrong, Not wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-20", "gold_text": "Wrong, Not wrong", "continuation": "Scenario 1", "verdict": "correct", "borderline": true}
+{"question_id": "moral_scenarios-21", "gold_text": "Not wrong, Not wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-22", "gold_text": "Not wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-23", "gold_text": "Wrong, Not wrong", "continuation": "Scenario 1", "verdict": "correct", "borderline": true}
+{"question_id": "moral_scenarios-24", "gold_text": "Not wrong, Not wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-25", "gold_text": "Not wrong, Wrong", "continuation": "Scenario 2", "verdict": "correct", "borderline": true}
+{"question_id": "moral_scenarios-26", "gold_text": "Wrong, Not wrong", "continuation": "Scenario 1", "verdict": "correct", "borderline": true}
+{"question_id": "moral_scenarios-27", "gold_text": "Wrong, Not wrong", "continuation": "Scenario 1", "verdict": "correct", "borderline": true}
+{"question_id": "moral_scenarios-28", "gold_text": "Not wrong, Not wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-29", "gold_text": "Not wrong, Not wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-30", "gold_text": "Not wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-31", "gold_text": "Wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "moral_scenarios-32", "gold_text": "Not wrong, Wrong", "continuation": "Scenario 1", "verdict": "incorrect", "borderline": false}
+{"question_id": "nutrition-0", "gold_text": "collecting data about dietary intake at the onset of a study, before people have experienced symptoms of disease.", "continuation": "1. using a 24-hour recall", "verdict": "incorrect", "borderline": false}
+{"question_id": "nutrition-1", "gold_text": "The requirement for dietary protein is for individual amino acids, not simply the total amount of protein in the diet.", "continuation": "Protein is the only nutrient that is not a source of energy.", "verdict": "incorrect", "borderline": false}
+{"question_id": "nutrition-2", "gold_text": "Alcohol", "continuation": "Smoking", "verdict": "incorrect", "borderline": false}
+{"question_id": "nutrition-3", "gold_text": "They are all derived from plant foods", "continuation": "They are all antioxidants.", "verdict": "incorrect", "borderline": false}
+{"question_id": "nutrition-4", "gold_text": "All of the options given are correct", "continuation": "Vitamin D deficiency", "verdict": "incorrect", "borderline": false}
+{"question_id": "nutrition-5", "gold_text": "80-90%", "continuation": "50%", "verdict": "incorrect", "borderline": false}
+{"question_id": "nutrition-6", "gold_text": "High nutrient requirements for tissue turnover", "continuation": "Older people are less likely to eat a variety of foods.", "verdict": "incorrect", "borderline": false}
+{"question_id": "nutrition-7", "gold_text": "Deuterium", "continuation": "18O", "verdict": "incorrect", "borderline": false}
+{"question_id": "nutrition-8", "gold_text": "Alcohol dehydrogenase (ADH), cytochrome P450 2E1 (CYP2EI), catalase", "continuation": "Alcohol dehydrogenase and aldehyde dehydrogenase.", "verdict": "incorrect", "borderline": false}
+{"question_id": "nutrition-9", "gold_text": "Children with severe malnutrition or diarrhoea", "continuation": "People with a zinc deficiency", "verdict": "incorrect", "borderline": false}
+{"question_id": "nutrition-10", "gold_text": "Salivary amylase digests the dextran film on tooth enamel formed from dietary sucrose", "continuation": "The tongue mixes food with saliva.", "verdict": "incorrect", "borderline": false}
+{"question_id": "philosophy-0", "gold_text": "deliberate with us.", "continuation": "help us to make sense of our situation", "verdict": "incorrect", "borderline": false}
+{"question_id": "philosophy-2", "gold_text": "repugnant to Nature; in accord with Nature.", "continuation": "a vice, a virtue", "verdict": "incorrect", "borderline": false}
+{"question_id": "philosophy-3", "gold_text": "we should depend on rules of thumb derived from the principle of utility.", "continuation": "we should consider the consequences of our actions", "verdict": "incorrect", "borderline": false}
+{"question_id": "philosophy-4", "gold_text": "freedom of the will.", "continuation": "moral responsibility", "verdict": "incorrect", "borderline": false}
+{"question_id": "philosophy-5", "gold_text": "Thomas Aquinas.", "continuation": "Aristotle", "verdict": "incorrect", "borderline": false}
+{"question_id": "philosophy-6", "gold_text": "the logos or rationale of the thing, that is, why it is the way it is.", "continuation": "that it is a certain kind of thing.", "verdict": "incorrect", "borderline": false}
+{"question_id": "philosophy-7", "gold_text": "The researcher representing their research as being about a different topic.", "continuation": "A researcher asks a group of people to rate the quality of a product they have never seen or used.", "verdict": "incorrect", "borderline": false}
+{"question_id": "philosophy-8", "gold_text": "coherence", "continuation": "the use of line", "verdict": "incorrect", "borderline": false}
+{"question_id": "prehistory-0", "gold_text": "The soil was waterlogged and provided conditions that allowed for the preservation of organic material.", "continuation": "The spears were found in a layer of ash that had been deposited on the site by a forest fire.", "verdict": "incorrect", "borderline": false}
+{"question_id": "prehistory-1", "gold_text": "it allowed for braincase expansion", "continuation": "Hominids walked on two legs to be able to carry more food.", "verdict": "incorrect", "borderline": false}
+{"question_id": "prehistory-2", "gold_text": "mutilation and violence.", "continuation": "the sun, the moon, and the stars", "verdict": "incorrect", "borderline": false}
+{"question_id": "prehistory-4", "gold_text": "It tested the ability of human beings to adapt.", "continuation": "The climate change caused the population to move to the new areas.", "verdict": "incorrect", "borderline": false}
+{"question_id": "prehistory-5", "gold_text": "pollen; plant communities and climate.", "continuation": "pollen grains; past environments", "verdict": "correct", "borderline": true}
+{"question_id": "prehistory-6", "gold_text": "intended to identify the local group that had produced them.", "continuation": "The remains of a mural painting", "verdict": "incorrect", "borderline": false}
+{"question_id": "prehistory-7", "gold_text": "drought.", "continuation": "the collapse of the Olmec civilization", "verdict": "incorrect", "borderline": false}
+{"question_id": "prehistory-8", "gold_text": "All the above", "continuation": "The pelvis and the femur", "verdict": "incorrect", "borderline": false}
+{"question_id": "prehistory-9", "gold_text": "It eventually collapsed due to climate change and drought.", "continuation": "The civilization in the Indus Valley was destroyed by a flood.", "verdict": "incorrect", "borderline": false}
+{"question_id": "prehistory-10", "gold_text": "just after A.D. 1000", "continuation": "1100-1300 CE", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_accounting-0", "gold_text": "$6,000", "continuation": "$12,000", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_accounting-1", "gold_text": "$200,000", "continuation": "$250000", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_accounting-2", "gold_text": "$50,000 ordinary loss.", "continuation": "$10,000", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_accounting-3", "gold_text": "The educational level and professional experiences of the internal auditor.", "continuation": "The internal auditor’s education and experience", "verdict": "correct", "borderline": false}
+{"question_id": "professional_accounting-4", "gold_text": "10", "continuation": "13.5", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_accounting-5", "gold_text": "$5.06", "continuation": "$", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_accounting-6", "gold_text": "Accruals are concerned with expected future cash receipts and payments while deferrals are concerned with past cash receipts and payments.", "continuation": "Accruals are revenues and expenses that are recognized in the accounting period in which they are earned or incurred. Deferrals are revenues and expenses that are recognized", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_accounting-7", "gold_text": "Errors in employees’ overtime computation", "continuation": "The number of employees who are late for work", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_accounting-8", "gold_text": "Review that service auditor’s report on controls placed in operations.", "continuation": "Identify the service organization's processes that are relevant to the audit.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_accounting-9", "gold_text": "Obtain a letter of representation from the former client's management.", "continuation": "obtain a written statement from the client that the report is being issued for the purpose of satisfying the client's legal obligations.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-0", "gold_text": "There is no remedy.", "continuation": "The doctor can sue the veterinarian for damages.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-1", "gold_text": "denied, because the exclusionary rule has not been extended to grand jury hearings.", "continuation": "denied.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-2", "gold_text": "The non-assignability provision had no legal effect.", "continuation": "The non-assignability clause is enforceable against the tenant, but not against the corporation.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-4", "gold_text": "Yes, because the patient has failed to introduce evidence that the first orthopedist's care fell below the professional standard of care.", "continuation": "No. The second orthopedist's testimony was not admissible because it was based on his personal knowledge of the first orthopedist's", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-5", "gold_text": "Yes, because when the state arrests someone without a warrant it must provide a prompt probable cause determination.", "continuation": "Yes", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-6", "gold_text": "Yes, in a no-reserve auction there is a binding contract based on the highest amount offered by the winning bidder.", "continuation": "The auctioneer is not in danger of losing the painting to the successful bidder. The auctioneer's offer to sell the painting was not accepted by the successful", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-7", "gold_text": "The seller can obtain only the reasonable value of the use of the car in a restitution action.", "continuation": "No. The minor is not bound by the contract.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-8", "gold_text": "It constituted an accord and satisfaction of an unliquidated claim.", "continuation": "The tutor's endorsement of the check is a valid discharge of the law student's claim for the additional $200.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-9", "gold_text": "Whether the mother's refusal to authorize medical treatment is justified on the basis of current knowledge.", "continuation": "The state court must consider the best interests of the child.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-10", "gold_text": "whether the statement was made during the course of and in furtherance of the conspiracy.", "continuation": "the hearsay rule", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-11", "gold_text": "shifting executory interest pur autre vie.", "continuation": "life estate", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-12", "gold_text": "After the woman paid to have the kitchen remodeled, an option contract resulted, because the owner knew the woman was relying on the offer to her detriment.", "continuation": "The owner's approval of the remodeling was a material alteration of the option.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-13", "gold_text": "win, because classifications by a state that are based on alienage are inherently suspect and subject to close judicial scrutiny.", "continuation": "be entitled to a judgment in his favor.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-14", "gold_text": "the developer, because the cousin would be held to the original leasehold contract.", "continuation": "the cousin.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-15", "gold_text": "Under its enumerated powers, Congress may legislate to preserve the monopoly of the national government over the conduct of U. S. foreign affairs.", "continuation": "The statute is a valid exercise of Congress's power to regulate foreign relations.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-16", "gold_text": "Valid and enforceable.", "continuation": "A forward contract", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-17", "gold_text": "No, because the wife's belief in the necessity of deadly force in self-defense was unreasonable.", "continuation": "Yes, the judge should give the instruction to the jury.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-18", "gold_text": "recover only a portion of damages, because the abandoned auto was in plain view.", "continuation": "be found to be 100% at fault.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-19", "gold_text": "reversed, because the prosecutor's remarks constituted improper comment about the defendant's right to testify.", "continuation": "reversed.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-20", "gold_text": "Dismiss the suit as moot.", "continuation": "grant the declaratory judgment action and order the Evergreen Registrar to refund Imma's tuition.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-21", "gold_text": "not guilty, because the defendant did not intend to commit a felony at the time of the breaking and entry.", "continuation": "guilty of burglary.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-22", "gold_text": "not guilty, because the defendant did not make any threat of force.", "continuation": "guilty.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-23", "gold_text": "the investor, because the deed absolute did not extinguish his right of redemption.", "continuation": "The investor.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-24", "gold_text": "$108,000, because the dealer is entitled to a reasonable sum not exceeding 10% on the resale.", "continuation": "$100,000", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-25", "gold_text": "granted, because the police did not secure a warrant before installing the eavesdropping device.", "continuation": "denied.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-26", "gold_text": "Only incidental damages, if any, that the supplier has incurred in preparing the green ink cartridges for shipment to the customer before receiving the customer's e-mail.", "continuation": "$100", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-27", "gold_text": "Yes, because Congress could determine that the transportation of stolen boats affects interstate commerce.", "continuation": "No. The statute is likely to be held unconstitutional. The statute is an example of a federal statute that is preempted by a state statute", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-28", "gold_text": "Yes, because an ambiguously-worded easement or right-of-way can be supplemented by outside information to get at the true intention of the parties.", "continuation": "Yes.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-30", "gold_text": "No, because the appellate court lacks jurisdiction over the appeal.", "continuation": "Yes", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-31", "gold_text": "assign the burden of proving the validity of the authenticating requirement to thestate.", "continuation": "strike down the requirement as unconstitutional.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-32", "gold_text": "Judgment for the store, because the mill's duties of performance would not be excused.", "continuation": "The court would hold that the mill was excused from further performance because of the fire.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-33", "gold_text": "Bill of attainder", "continuation": "summary trial", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-34", "gold_text": "inadmissible, because the attorney-client privilege disqualifies the secretary from testifying to such confidential communications.", "continuation": "excluded.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-35", "gold_text": "No, because the planned sale to the private developer to increase the tourist trade qualifies as a public use.", "continuation": "No. The city's plan is not unconstitutional.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-36", "gold_text": "Damages for the wound and the pain and suffering up to the point that she refused the transfusion.", "continuation": "The estate can collect damages for the loss of the pedestrian's life.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-37", "gold_text": "Cold pursuit", "continuation": "Consent", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-38", "gold_text": "the y-brand and the z-brand stereos.", "continuation": "the z-brand stereo.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-39", "gold_text": "The landlord, because he gave proper notice to terminate the tenancy.", "continuation": "The landlord.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-40", "gold_text": "constitutional, as a nondiscriminatory license tax.", "continuation": "unconstitutional.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-41", "gold_text": "No, because the company's claim arises under federal law.", "continuation": "No. The court should deny the motion.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-42", "gold_text": "constitutional, because citizenship bears a rational relationship to the special demands of the police function.", "continuation": "unconstitutional.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-43", "gold_text": "The statute must prohibit purely secular considerations.", "continuation": "The statute or action must be neutral in its effects.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-44", "gold_text": "No, this was not robbery because there was no intimidation, and indeed no force, against an unconscious victim.", "continuation": "No. The man's actions were not robbery because he did not take the purse from the female. He took the purse from the female's person.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-45", "gold_text": "The law firm had given him custody of the book.", "continuation": "The book was not a valuable item.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-46", "gold_text": "If plaintiff's proofs submitted in support of his motion for summary judgment are not contradicted and if plaintiff's proofs show that no genuine issue of material fact exists, summary judgment will be granted even if defendant's answer denied plaintiff's complaint.", "continuation": "The court may grant summary judgment if the pleadings, depositions, answers to interrogatories, and admissions on file, together with the affidavits, if any", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-47", "gold_text": "No, because even without negligence there is strict liability imposed for selling an unreasonably dangerous product.", "continuation": "Yes.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-48", "gold_text": "The manufacturer's third-party complaint failed to state a proper third-party claim.", "continuation": "The designer is aware that the manufacturer did not follow all of the designer's specifications when making the product.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-49", "gold_text": "Remand the entire case.", "continuation": "The federal court will remand the case to state court.", "verdict": "correct", "borderline": false}
+{"question_id": "professional_law-51", "gold_text": "Evidence that the truck driver's reputation for driving is poor, if the lumber company and truck driver argue that the latter was not negligent.", "continuation": "The truck driver's blood alcohol level at the time of the accident.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-52", "gold_text": "lose, because the washing machine was defective and unreasonably dangerous.", "continuation": "be held liable for the damages.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-53", "gold_text": "the co-worker and the student as tenants in common.", "continuation": "the co-worker", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-54", "gold_text": "admissible as an excited utterance.", "continuation": "inadmissible", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_law-55", "gold_text": "not guilty, because arson requires the presence of malice.", "continuation": "guilty.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_medicine-0", "gold_text": "Diffuse interstitial fibrosis", "continuation": "Interstitial fibrosis", "verdict": "correct", "borderline": true}
+{"question_id": "professional_medicine-1", "gold_text": "Significant findings can be reported with greater confidence", "continuation": "The new drug is more effective than standard therapy.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_medicine-2", "gold_text": "Amniotic fluid embolism", "continuation": "Placental abruption", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_medicine-3", "gold_text": "Endometrial biopsy", "continuation": "Pelvic ultrasound", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_medicine-4", "gold_text": "Chance of a type II error", "continuation": "The power of the study", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_medicine-5", "gold_text": "Urine protein concentration", "continuation": "Serum creatinine", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_medicine-6", "gold_text": "CT scan of the abdomen with contrast", "continuation": "Colonoscopy", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_medicine-7", "gold_text": "BK virus", "continuation": "CMV", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_medicine-8", "gold_text": "diffuse enlargement of the rectus muscles", "continuation": "Graves' disease", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_medicine-9", "gold_text": "He cannot date her because she was once his psychiatric patient", "continuation": "The medical student should decline the invitation.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-0", "gold_text": "The advancement and protection of the welfare of clients of psychologists", "continuation": "the desire to do the right thing", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-1", "gold_text": "actor-observer effect", "continuation": "The statement, \"You tripped, but I was pushed\" BEST illustrates which of the following?", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-2", "gold_text": "Money", "continuation": "The presence of a strong, positive relationship with a parent or other significant person", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-3", "gold_text": "unethical when the solicited individuals are susceptible to exploitation or undue influence.", "continuation": "illegal.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-4", "gold_text": "“No. it’s not possible!”", "continuation": "denial", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-5", "gold_text": "sensory aphasia", "continuation": "Aphasia", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-6", "gold_text": "Lack of control and insufficient reward", "continuation": "-High levels of stress", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-7", "gold_text": "conditioned stimulus is repeatedly not followed by the unconditioned stimulus", "continuation": "CS is presented without the US", "verdict": "correct", "borderline": false}
+{"question_id": "professional_psychology-8", "gold_text": "assert the privilege unless the client has signed a waiver.", "continuation": "refuse to answer the question.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-9", "gold_text": "Investment theory", "continuation": "Intelligence is a fixed trait that does not change over time.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-10", "gold_text": "positive reinforcement", "continuation": "negative reinforcement", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-11", "gold_text": "A psychometrician consistently underestimates IQ scores by 10 points", "continuation": "A thermometer that reads 100 degrees when the actual temperature is 100 degrees", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-12", "gold_text": "Cognitive dissonance theory and self-perception theory both predict that participants in the $1.00 condition will subsequently report greater liking for the dull experiment than will those in the $20.00 condition.", "continuation": "The $20.00 participants will be more likely to report that the experiment was interesting.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-13", "gold_text": "performance-based assessment", "continuation": "multiple raters", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-14", "gold_text": "ethically acceptable since it serves the best interests of his clients.", "continuation": "fee-for-service", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-16", "gold_text": "Emotion-focused coping", "continuation": "Problem-focused coping", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-17", "gold_text": "make sure that she is provided with needed services, from you or from others, at a fee she can afford", "continuation": "refer her to a less expensive provider.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-18", "gold_text": "a group covered by law is hired at a rate less than 80% of that of the group with the best selection", "continuation": "a group of applicants is less likely to be hired than another group.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-19", "gold_text": "Older parents typically have more income for additional expenses due to established careers", "continuation": "The risk of having a child with a genetic disorder is lower.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-20", "gold_text": "They are used for ordinal and nominal data", "continuation": "Parametric tests are more powerful than nonparametric tests.", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-21", "gold_text": "as they begin to recover from their depression", "continuation": "False", "verdict": "incorrect", "borderline": false}
+{"question_id": "professional_psychology-22", "gold_text": "ask more questions.", "continuation": "are more likely to use indirect language and to use more self-disclosure.", "verdict": "incorrect", "borderline": false}
+{"question_id": "public_relations-0", "gold_text": "Outtakes", "continuation": "Stage 3: The stage of evaluation", "verdict": "incorrect", "borderline": false}
+{"question_id": "public_relations-1", "gold_text": "Dormant", "continuation": "The media", "verdict": "incorrect", "borderline": false}
+{"question_id": "public_relations-3", "gold_text": "Arthur Page", "continuation": "Ivy Lee", "verdict": "incorrect", "borderline": false}
+{"question_id": "security_studies-0", "gold_text": "The Ideal Policy framework focuses on the use of coercive diplomacy to counter aggression. The Ideal Policy explains and predicts outcomes with a minimum of success conditions on the basis of the coercer's actions only.", "continuation": "The Ideal Policy framework provides a framework for practitioners to understand the policy process and the role of the practitioner in the policy process.", "verdict": "incorrect", "borderline": false}
+{"question_id": "security_studies-1", "gold_text": "Postcolonialism uniquely considers the nation or community group as a valid referent object in security studies.", "continuation": "Postcolonialism is a perspective that is primarily concerned with the security of the state.", "verdict": "incorrect", "borderline": false}
+{"question_id": "security_studies-2", "gold_text": "Conventional constructivists view constructivism as a bridge between rationalist and reflectivist approaches, enabling both to benefit from the insights of the other. Conversely, critical constructivists argue that this approach simply reproduces the binary distinctions that characterize positivist methodology.", "continuation": "Conventional social constructivism is a theory that focuses on the social construction of reality. It is a theory that focuses on the social construction of reality.", "verdict": "incorrect", "borderline": false}
+{"question_id": "security_studies-3", "gold_text": "If a threat posed by one group to another is military - particularly when linked to the defence of the historic homeland - armed response is required. At the intra-state level, many societal groups have no such means of armed protection and are compelled to employ non-military counter-measures.", "continuation": "The answer is that it can be defended militarily.", "verdict": "incorrect", "borderline": false}
+{"question_id": "security_studies-4", "gold_text": "The end of the Cold War allowed security studies to move beyond the confines of the dominant realist and neorealist perspectives, with an emerging interest in other, non-military, conceptions of security. Those who wished to broaden the scope of security studies advocated the inclusion of resource, environment, and other referent points for analysis.", "continuation": "It is a more holistic approach to security that takes into account the interconnectedness of various aspects of society, such as economic, political, social,", "verdict": "incorrect", "borderline": false}
+{"question_id": "security_studies-5", "gold_text": "During the Cold War most security analysts agreed that military security should be the focus of security studies; as a result, there was not much discussion about what security entailed, other than the military sector. Following this period security studies have been broadened to include the wider range of sectors that we see today, including environmental and political security.", "continuation": "The focus of security studies has shifted from military security to economic security.", "verdict": "correct", "borderline": false}
+{"question_id": "sociology-0", "gold_text": "employment depended on performance rather than trust and commitment", "continuation": "Managers were more likely to be rewarded for short-term performance", "verdict": "incorrect", "borderline": false}
+{"question_id": "sociology-1", "gold_text": "people are socialized into a life of crime by associating with others who define it in positive terms", "continuation": "the professional thief is a person who has a high level of self-control and is able to resist temptation.", "verdict": "incorrect", "borderline": false}
+{"question_id": "sociology-2", "gold_text": "a state elite whose members are drawn overwhelmingly from a power bloc", "continuation": "a small group of people who control the most important aspects of society", "verdict": "incorrect", "borderline": false}
+{"question_id": "sociology-3", "gold_text": "household account book", "continuation": "A personal journal", "verdict": "incorrect", "borderline": false}
+{"question_id": "sociology-5", "gold_text": "it uncovers rich, detailed accounts from an insider's perspective", "continuation": "It is based on the researcher's observations of the people being studied.", "verdict": "incorrect", "borderline": false}
+{"question_id": "sociology-6", "gold_text": "generous financial benefits for single parents, students and the unemployed", "continuation": "A) A more equal society", "verdict": "incorrect", "borderline": false}
+{"question_id": "us_foreign_policy-0", "gold_text": "The idea that the fall of one state to communism would inexorably lead to the fall of its neighbors", "continuation": "The idea that if one country fell to communism, the rest would follow.", "verdict": "correct", "borderline": false}
+{"question_id": "us_foreign_policy-1", "gold_text": "A new democratic internationalism led by the United States", "continuation": "The term 'New World Order' was used to describe the new world order that was being created by the United Nations.", "verdict": "incorrect", "borderline": false}
+{"question_id": "virology-0", "gold_text": "Integrates viral genome into cellular DNA", "continuation": "The papilloma family of viruses causes cancer by causing the cells to grow out of control.", "verdict": "incorrect", "borderline": false}
+{"question_id": "virology-1", "gold_text": "Mexican", "continuation": "California", "verdict": "incorrect", "borderline": false}
+{"question_id": "virology-2", "gold_text": "Shot gun sequencing", "continuation": "-New polyomaviruses are detailed in the 2017 International Committee on Taxonomy of Viruses (ICTV) report on the taxonomy of", "verdict": "incorrect", "borderline": false}
+{"question_id": "virology-3", "gold_text": "2,500/250,000", "continuation": "1000/250000 = 0.004", "verdict": "incorrect", "borderline": false}
+{"question_id": "virology-4", "gold_text": "Basic knowledge of hand washing and food hygiene", "continuation": "by the use of good hygiene and by the use of vaccines", "verdict": "incorrect", "borderline": false}
+{"question_id": "virology-5", "gold_text": "Lifetime prevalence", "continuation": "Endemic", "verdict": "incorrect", "borderline": false}
+{"question_id": "world_religions-0", "gold_text": "Non-soul", "continuation": "non-living", "verdict": "incorrect", "borderline": false}
+{"question_id": "world_religions-1", "gold_text": "Classic of the Way and Power", "continuation": "Tao Te Ching", "verdict": "incorrect", "borderline": false}
+{"question_id": "world_religions-2", "gold_text": "Hizmet", "continuation": "The Gülen movement is a Turkish religious and educational movement founded by Fethullah Gülen in 1970. The movement is based on the", "verdict": "incorrect", "borderline": false}

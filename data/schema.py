@@ -1,12 +1,12 @@
 """Record schema for FIRS prompt datasets.
 
-One :class:`PromptRecord` per (question x format). See ARCHITECTURE.md section 3.
+One 'PromptRecord' per (question x format).
 
-The approved core schema is (question_id, subject, correct_label, format, prompt,
+The core schema is (question_id, subject, correct_label, format, prompt,
 model_answer, activation_path). This is a *superset*: it additionally carries the
 raw question, the options actually shown in this format, the correct option's
 position/text, and the original (unshuffled) correct label -- all needed for
-verification here and for scoring/analysis in later checkpoints.
+verification here and for downstream scoring and analysis.
 """
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ from typing import List, Optional
 # Letters used for MCQ option labelling, index-aligned to a 4-choice list.
 LETTERS = ("A", "B", "C", "D")
 
-# The four prompt formats (ARCHITECTURE.md section 2).
+# The four prompt formats.
 FORMATS = ("mcq", "oe", "mcq_shuffle", "mcq_nota")
 
 
@@ -34,8 +34,10 @@ class PromptRecord:
     correct_label: Optional[str]      # LETTERS[correct_position]; None for oe
     gold_text: str                    # correct answer text from the original question
     orig_correct_label: str           # correct letter in the original unshuffled MCQ
-    model_answer: str = ""            # filled during extraction (Checkpoint 3)
-    activation_path: str = ""         # filled during extraction (Checkpoint 3)
+    model_answer: str = ""            # greedy next-token decode, filled during extraction
+    activation_path: str = ""         # key into the saved .pt tensor for this row
+    continuation: str = ""            # raw greedy continuation (oe rows only);
+                                      # model_answer holds its cleaned first content line
 
     def to_json(self) -> str:
         return json.dumps(asdict(self), ensure_ascii=False)
@@ -56,7 +58,7 @@ def write_records(records, path) -> int:
 
 
 def read_records(path) -> List[PromptRecord]:
-    """Load records from a JSONL file (round-trips :func:`write_records`)."""
+    """Load records from a JSONL file (round-trips 'write_records')."""
     out: List[PromptRecord] = []
     with open(path, "r", encoding="utf-8") as f:
         for line in f:

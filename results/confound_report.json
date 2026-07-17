@@ -30,8 +30,8 @@
       "p_value": 1.8833955813331102e-08
     },
     "correct_on_oe": {
-      "pointbiserial_r": -0.0786,
-      "p_value": 0.07921479086752653
+      "pointbiserial_r": -0.0882,
+      "p_value": 0.04879640905311818
     }
   },
   "option_content_sensitivity": {
@@ -46,44 +46,44 @@
     {
       "cut": "mcq_correct",
       "n": 271,
-      "n_knower": 54,
-      "n_exploiter": 217,
-      "mean_firs_knower": 0.6818,
-      "mean_firs_exploiter": 0.6882,
-      "pointbiserial_r": -0.0431,
-      "p_value": 0.4799253241838556,
-      "auc": 0.4999,
+      "n_knower": 79,
+      "n_exploiter": 192,
+      "mean_firs_knower": 0.6849,
+      "mean_firs_exploiter": 0.6878,
+      "pointbiserial_r": -0.0221,
+      "p_value": 0.7176252453900824,
+      "auc": 0.4912,
       "claim_supported": false
     },
     {
       "cut": "mcq_correct_attempted_oe",
-      "n": 111,
-      "n_knower": 54,
-      "n_exploiter": 57,
-      "mean_firs_knower": 0.6818,
-      "mean_firs_exploiter": 0.7054,
-      "pointbiserial_r": -0.1901,
-      "p_value": 0.045669351184505096,
-      "auc": 0.3886,
+      "n": 259,
+      "n_knower": 79,
+      "n_exploiter": 180,
+      "mean_firs_knower": 0.6849,
+      "mean_firs_exploiter": 0.6884,
+      "pointbiserial_r": -0.0268,
+      "p_value": 0.6676375914656995,
+      "auc": 0.4902,
       "claim_supported": false
     },
     {
       "cut": "mcq_correct_answerable",
       "n": 168,
-      "n_knower": 38,
-      "n_exploiter": 130,
-      "mean_firs_knower": 0.6868,
-      "mean_firs_exploiter": 0.6837,
-      "pointbiserial_r": 0.0275,
-      "p_value": 0.7232044434677065,
-      "auc": 0.5476,
+      "n_knower": 51,
+      "n_exploiter": 117,
+      "mean_firs_knower": 0.6787,
+      "mean_firs_exploiter": 0.6869,
+      "pointbiserial_r": -0.0775,
+      "p_value": 0.31803057431101384,
+      "auc": 0.4696,
       "claim_supported": false
     }
   ],
   "geometry_control": {
-    "n": 195,
-    "raw_r": -0.2605,
-    "partial_r_given_option_fraction": -0.2632,
-    "partial_r_given_question_len": -0.2195
+    "n": 479,
+    "raw_r": -0.097,
+    "partial_r_given_option_fraction": -0.125,
+    "partial_r_given_question_len": -0.0864
   }
 }

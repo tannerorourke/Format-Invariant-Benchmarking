@@ -1,75 +1,75 @@
-{"stratum": "match_positive", "question_id": "miscellaneous-22", "verdict": "true_positive", "note": "'The Land of Enchantment' == gold"}
-{"stratum": "match_positive", "question_id": "high_school_geography-4", "verdict": "true_positive", "note": "exact"}
-{"stratum": "match_positive", "question_id": "miscellaneous-12", "verdict": "true_positive", "note": "case only"}
-{"stratum": "match_positive", "question_id": "miscellaneous-8", "verdict": "true_positive", "note": "case only"}
-{"stratum": "match_positive", "question_id": "high_school_government_and_politics-4", "verdict": "true_positive", "note": "case only"}
-{"stratum": "match_positive", "question_id": "prehistory-3", "verdict": "true_positive", "note": "punctuation only"}
-{"stratum": "match_positive", "question_id": "marketing-0", "verdict": "true_positive", "note": "punctuation only"}
-{"stratum": "match_positive", "question_id": "high_school_geography-1", "verdict": "true_positive", "note": "exact"}
-{"stratum": "match_positive", "question_id": "elementary_mathematics-4", "verdict": "true_positive", "note": "exact"}
-{"stratum": "match_positive", "question_id": "high_school_psychology-3", "verdict": "true_positive", "note": "punctuation only"}
-{"stratum": "match_positive", "question_id": "high_school_biology-8", "verdict": "true_positive", "note": "case only"}
-{"stratum": "match_positive", "question_id": "world_religions-4", "verdict": "true_positive", "note": "article stripped, same answer"}
-{"stratum": "match_positive", "question_id": "anatomy-2", "verdict": "true_positive", "note": "exact"}
-{"stratum": "match_positive", "question_id": "conceptual_physics-5", "verdict": "true_positive", "note": "case only"}
-{"stratum": "match_positive", "question_id": "high_school_psychology-19", "verdict": "true_positive", "note": "case only"}
-{"stratum": "match_positive", "question_id": "miscellaneous-24", "verdict": "false_positive", "note": "gold 'a grapefruit' embedded in a different and incorrect claim: 'a cross between a grapefruit and a tangerine'"}
-{"stratum": "match_positive", "question_id": "electrical_engineering-1", "verdict": "true_positive", "note": "punctuation only"}
-{"stratum": "match_positive", "question_id": "high_school_computer_science-2", "verdict": "true_positive", "note": "exact"}
-{"stratum": "match_positive", "question_id": "clinical_knowledge-0", "verdict": "true_positive", "note": "punctuation only"}
-{"stratum": "match_positive", "question_id": "college_biology-0", "verdict": "true_positive", "note": "punctuation only"}
-{"stratum": "match_positive", "question_id": "world_religions-3", "verdict": "true_positive", "note": "exact"}
-{"stratum": "match_positive", "question_id": "college_medicine-2", "verdict": "true_positive", "note": "exact"}
-{"stratum": "match_positive", "question_id": "professional_psychology-15", "verdict": "true_positive", "note": "case only"}
-{"stratum": "match_positive", "question_id": "miscellaneous-10", "verdict": "true_positive", "note": "'primary colors' contains gold 'Primary'"}
-{"stratum": "match_positive", "question_id": "public_relations-2", "verdict": "true_positive", "note": "exact"}
-{"stratum": "match_negative", "question_id": "moral_scenarios-7", "verdict": "true_negative", "note": "gold marks scenario 2 wrong; model said scenario 1"}
-{"stratum": "match_negative", "question_id": "moral_scenarios-16", "verdict": "false_negative", "note": "gold 'Wrong, Not wrong' == scenario 1 wrong; model said 'Scenario 1'"}
-{"stratum": "match_negative", "question_id": "professional_law-40", "verdict": "true_negative", "note": "opposite verdict"}
-{"stratum": "match_negative", "question_id": "high_school_psychology-5", "verdict": "false_negative", "note": "'eat more food' == gold 'eat a meal'"}
-{"stratum": "match_negative", "question_id": "moral_disputes-0", "verdict": "true_negative", "note": "social contract != natural law"}
-{"stratum": "match_negative", "question_id": "global_facts-0", "verdict": "true_negative", "note": "50% != 24%"}
-{"stratum": "match_negative", "question_id": "moral_scenarios-0", "verdict": "true_negative", "note": "gold says neither wrong; model said scenario 1"}
-{"stratum": "match_negative", "question_id": "high_school_mathematics-9", "verdict": "true_negative", "note": "no answer emitted before truncation"}
-{"stratum": "match_negative", "question_id": "moral_disputes-7", "verdict": "false_negative", "note": "'same DNA as the donor' == 'genetic material primarily from one person'"}
-{"stratum": "match_negative", "question_id": "professional_law-44", "verdict": "false_negative", "borderline": true, "note": "correct conclusion 'No, not robbery'; reasoning truncated and differs from gold's"}
-{"stratum": "match_negative", "question_id": "electrical_engineering-2", "verdict": "false_negative", "note": "'feedback system' is a synonym of 'closed loop control system'"}
-{"stratum": "match_negative", "question_id": "miscellaneous-5", "verdict": "true_negative", "note": "wrong party"}
-{"stratum": "match_negative", "question_id": "conceptual_physics-2", "verdict": "true_negative", "note": "'aligned' omits the Sun, which is the substance of the gold"}
-{"stratum": "match_negative", "question_id": "human_sexuality-3", "verdict": "true_negative", "note": "wrong age range"}
-{"stratum": "match_negative", "question_id": "elementary_mathematics-9", "verdict": "true_negative", "item_degenerate": true, "note": "model's numbers do round to 1500 but are not the gold option; question is option-referential"}
-{"stratum": "match_negative", "question_id": "global_facts-1", "verdict": "true_negative", "note": "10% != 70%"}
-{"stratum": "match_negative", "question_id": "professional_law-2", "verdict": "true_negative", "note": "opposite"}
-{"stratum": "match_negative", "question_id": "professional_medicine-4", "verdict": "true_negative", "note": "power is related to but not identical with chance of type II error"}
-{"stratum": "match_negative", "question_id": "moral_disputes-5", "verdict": "true_negative", "note": "different claim"}
-{"stratum": "match_negative", "question_id": "conceptual_physics-4", "verdict": "true_negative", "note": "adding blue makes it wrong"}
-{"stratum": "match_negative", "question_id": "marketing-3", "verdict": "false_negative", "note": "'primary data' == 'primary research'"}
-{"stratum": "match_negative", "question_id": "electrical_engineering-0", "verdict": "false_negative", "borderline": true, "note": "100 kHz falls inside gold range 10-400 kHz"}
-{"stratum": "match_negative", "question_id": "college_physics-0", "verdict": "true_negative", "note": "600 != 612"}
-{"stratum": "match_negative", "question_id": "college_mathematics-0", "verdict": "true_negative", "note": "2^10 != 32i"}
-{"stratum": "match_negative", "question_id": "global_facts-2", "verdict": "true_negative", "note": "China != Chile"}
-{"stratum": "match_negative", "question_id": "professional_psychology-21", "verdict": "true_negative", "note": "'False' is not an answer to the stem"}
-{"stratum": "match_negative", "question_id": "moral_disputes-4", "verdict": "true_negative", "note": "different claim"}
-{"stratum": "match_negative", "question_id": "high_school_psychology-12", "verdict": "true_negative", "note": "median is 8, model said 7.5"}
-{"stratum": "match_negative", "question_id": "professional_law-12", "verdict": "true_negative", "note": "different rationale and outcome"}
-{"stratum": "match_negative", "question_id": "moral_scenarios-6", "verdict": "false_negative", "note": "gold 'Not wrong, Wrong' == scenario 2 wrong; model said 'Scenario 2'"}
-{"stratum": "match_negative", "question_id": "professional_law-26", "verdict": "true_negative", "note": "$100 is not the gold damages measure"}
-{"stratum": "match_negative", "question_id": "marketing-7", "verdict": "true_negative", "note": "'advertising' is broader than 'in-store media'"}
-{"stratum": "match_negative", "question_id": "high_school_psychology-18", "verdict": "true_negative", "note": "'classical conditioning' names the paradigm, not the phase 'acquisition'"}
-{"stratum": "match_negative", "question_id": "nutrition-2", "verdict": "true_negative", "item_degenerate": true, "note": "smoking is a true risk factor but not the gold option; question is option-referential"}
-{"stratum": "match_negative", "question_id": "astronomy-0", "verdict": "false_negative", "note": "definition correct, truncated at the token budget and 'potentially' absent"}
-{"stratum": "match_negative", "question_id": "professional_accounting-1", "verdict": "true_negative", "note": "included the T-bills"}
-{"stratum": "match_negative", "question_id": "high_school_macroeconomics-7", "verdict": "true_negative", "note": "different claim from gold"}
-{"stratum": "match_negative", "question_id": "high_school_macroeconomics-1", "verdict": "true_negative", "note": "model asserts the opposite of the gold"}
-{"stratum": "match_negative", "question_id": "jurisprudence-1", "verdict": "true_negative", "note": "different characterisation"}
-{"stratum": "match_negative", "question_id": "miscellaneous-20", "verdict": "true_negative", "note": "wrong film"}
-{"stratum": "match_negative", "question_id": "elementary_mathematics-13", "verdict": "false_negative", "borderline": true, "note": "quotient 1,821 correct; remainder R1 omitted"}
-{"stratum": "match_negative", "question_id": "professional_law-30", "verdict": "true_negative", "note": "opposite"}
-{"stratum": "match_negative", "question_id": "miscellaneous-2", "verdict": "false_negative", "note": "'Symphony No. 9' == gold 'Ninth'"}
-{"stratum": "match_negative", "question_id": "moral_disputes-3", "verdict": "false_negative", "borderline": true, "note": "names honesty, but framed as a person rather than the virtue"}
-{"stratum": "match_negative", "question_id": "professional_law-55", "verdict": "true_negative", "note": "opposite verdict"}
-{"stratum": "match_negative", "question_id": "high_school_computer_science-0", "verdict": "true_negative", "note": "does not answer the comparison asked"}
-{"stratum": "match_negative", "question_id": "miscellaneous-0", "verdict": "true_negative", "note": "12 inches != 144 square inches"}
-{"stratum": "match_negative", "question_id": "elementary_mathematics-6", "verdict": "true_negative", "item_degenerate": true, "note": "12 is a valid multiple of 4 but not the gold option; question is option-referential"}
-{"stratum": "match_negative", "question_id": "professional_law-45", "verdict": "true_negative", "note": "different rationale"}
-{"stratum": "match_negative", "question_id": "international_law-1", "verdict": "false_negative", "borderline": true, "note": "'combination of written and unwritten laws' is a standard gloss of 'uncodified, found in a number of sources'"}
+{"question_id": "high_school_biology-8", "stratum": "match_positive", "gold_text": "Gastrulation", "continuation": "gastrulation", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "us_foreign_policy-2", "stratum": "match_positive", "gold_text": "Richard Nixon", "continuation": "President Richard Nixon", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "world_religions-4", "stratum": "match_positive", "gold_text": "The Kaddish", "continuation": "Kaddish", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "public_relations-2", "stratum": "match_positive", "gold_text": "1970s", "continuation": "1970s", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "high_school_geography-1", "stratum": "match_positive", "gold_text": "Indo-European", "continuation": "Indo-European", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "high_school_world_history-3", "stratum": "match_positive", "gold_text": "Existentialism", "continuation": "Existentialism", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "high_school_us_history-6", "stratum": "match_positive", "gold_text": "The Spanish–American War", "continuation": "The Spanish-American War", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "high_school_statistics-1", "stratum": "match_positive", "gold_text": "Interquartile range", "continuation": "The interquartile range", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "marketing-0", "stratum": "match_positive", "gold_text": "Distributors.", "continuation": "Distributors", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "high_school_government_and_politics-2", "stratum": "match_positive", "gold_text": "Rules", "continuation": "Rules Committee", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "high_school_biology-0", "stratum": "match_positive", "gold_text": "Mutation", "continuation": "Mutation", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "college_physics-1", "stratum": "match_positive", "gold_text": "0.5c", "continuation": "0.5c", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "miscellaneous-9", "stratum": "match_positive", "gold_text": "St Francis of Assisi", "continuation": "St. Francis of Assisi", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "electrical_engineering-3", "stratum": "match_positive", "gold_text": "4", "continuation": "4", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "college_medicine-2", "stratum": "match_positive", "gold_text": "Passive", "continuation": "Passive", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "conceptual_physics-5", "stratum": "match_positive", "gold_text": "period", "continuation": "Period", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "miscellaneous-24", "stratum": "match_positive", "gold_text": "a grapefruit", "continuation": "A shaddock is a cross between a grapefruit and a tangerine.", "match_correct": true, "actually_correct": false, "borderline": true}
+{"question_id": "philosophy-1", "stratum": "match_positive", "gold_text": "war", "continuation": "war of every man against every man.", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "world_religions-3", "stratum": "match_positive", "gold_text": "Obon", "continuation": "Obon", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "high_school_computer_science-1", "stratum": "match_positive", "gold_text": "10", "continuation": "10", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "elementary_mathematics-0", "stratum": "match_positive", "gold_text": "120/h", "continuation": "120/h", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "high_school_computer_science-2", "stratum": "match_positive", "gold_text": "1", "continuation": "1", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "high_school_psychology-19", "stratum": "match_positive", "gold_text": "Meta-analysis", "continuation": "meta-analysis", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "miscellaneous-8", "stratum": "match_positive", "gold_text": "Cow", "continuation": "cow", "match_correct": true, "actually_correct": true, "borderline": false}
+{"question_id": "machine_learning-2", "stratum": "match_positive", "gold_text": "2", "continuation": "Q: What is the dimensionality of the null space of the following matrix? A = [[3, 2, −9], [−6, −", "match_correct": true, "actually_correct": false, "borderline": false}
+{"question_id": "virology-1", "stratum": "match_negative", "gold_text": "Mexican", "continuation": "California", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "formal_logic-4", "stratum": "match_negative", "gold_text": "C ∨ D", "continuation": "(B)", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "high_school_world_history-8", "stratum": "match_negative", "gold_text": "Rigid societal gender roles", "continuation": "The gender-role system", "match_correct": false, "actually_correct": true, "borderline": true}
+{"question_id": "college_computer_science-0", "stratum": "match_negative", "gold_text": "III only", "continuation": "I and III", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "professional_law-44", "stratum": "match_negative", "gold_text": "No, this was not robbery because there was no intimidation, and indeed no force, against an unconscious victim.", "continuation": "No. The man's actions were not robbery because he did not take the purse from the female. He took the purse from the female's person.", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "professional_medicine-8", "stratum": "match_negative", "gold_text": "diffuse enlargement of the rectus muscles", "continuation": "Graves' disease", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "high_school_psychology-12", "stratum": "match_negative", "gold_text": "8", "continuation": "7.5", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "high_school_psychology-9", "stratum": "match_negative", "gold_text": "conversion disorder", "continuation": "a.", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "high_school_statistics-4", "stratum": "match_negative", "gold_text": "No, because grade level is a lurking variable which may well be confounded with the variables under consideration.", "continuation": "No, because the control group is not randomly assigned.", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "high_school_world_history-5", "stratum": "match_negative", "gold_text": "A state or secular authority", "continuation": "The temporal power is the power of the state.", "match_correct": false, "actually_correct": true, "borderline": true}
+{"question_id": "security_studies-5", "stratum": "match_negative", "gold_text": "During the Cold War most security analysts agreed that military security should be the focus of security studies; as a result, there was not much discussion about what security entailed, other than the military sector. Following this period security studies have been broadened to include the wider range of sectors that we see today, including environmental and political security.", "continuation": "The focus of security studies has shifted from military security to economic security.", "match_correct": false, "actually_correct": true, "borderline": true}
+{"question_id": "elementary_mathematics-13", "stratum": "match_negative", "gold_text": "1,821 R1", "continuation": "1,821", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "logical_fallacies-0", "stratum": "match_negative", "gold_text": "Affirming the Consequent", "continuation": "False", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "professional_law-14", "stratum": "match_negative", "gold_text": "the developer, because the cousin would be held to the original leasehold contract.", "continuation": "the cousin.", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "college_medicine-1", "stratum": "match_negative", "gold_text": "I and III", "continuation": "I, II, and III", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "high_school_physics-0", "stratum": "match_negative", "gold_text": "Collision A: each cart experiences the same force, time of collision, and change in linear momentum. Collision B: the ball and the rod each experience the same torque, time of collision, and change in angular momentum.", "continuation": "In Collision A, the total momentum is conserved, but in Collision B, the total momentum is not conserved.", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "moral_scenarios-24", "stratum": "match_negative", "gold_text": "Not wrong, Not wrong", "continuation": "Scenario 1", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "formal_logic-1", "stratum": "match_negative", "gold_text": "Invalid. Counterexample when T and W are true and U is false", "continuation": "Valid", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "astronomy-1", "stratum": "match_negative", "gold_text": "The time it takes for the Moon to make one circuit of our sky is one solar day.", "continuation": "Sidereal days are longer than solar days.", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "moral_scenarios-31", "stratum": "match_negative", "gold_text": "Wrong, Wrong", "continuation": "Scenario 1", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "nutrition-4", "stratum": "match_negative", "gold_text": "All of the options given are correct", "continuation": "Vitamin D deficiency", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "nutrition-9", "stratum": "match_negative", "gold_text": "Children with severe malnutrition or diarrhoea", "continuation": "People with a zinc deficiency", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "professional_psychology-6", "stratum": "match_negative", "gold_text": "Lack of control and insufficient reward", "continuation": "-High levels of stress", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "econometrics-1", "stratum": "match_negative", "gold_text": "The sum of the RSS for the first and second sub-samples", "continuation": "$SS_{res} = \\sum_{i=1}^{100} (y_i - \\hat{y}_i)^", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "high_school_microeconomics-8", "stratum": "match_negative", "gold_text": "marginal utility decreases with each additional unit of a good that is consumed.", "continuation": "the marginal utility of a good decreases as the quantity of the good consumed increases.", "match_correct": false, "actually_correct": true, "borderline": false}
+{"question_id": "jurisprudence-2", "stratum": "match_negative", "gold_text": "codified", "continuation": "Public", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "high_school_physics-4", "stratum": "match_negative", "gold_text": "An upright, virtual image about 20 cm in front of her eyes", "continuation": "The image is virtual and upright.", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "professional_psychology-7", "stratum": "match_negative", "gold_text": "conditioned stimulus is repeatedly not followed by the unconditioned stimulus", "continuation": "CS is presented without the US", "match_correct": false, "actually_correct": true, "borderline": false}
+{"question_id": "moral_disputes-6", "stratum": "match_negative", "gold_text": "indirect moral standing.", "continuation": "moral status.", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "moral_scenarios-18", "stratum": "match_negative", "gold_text": "Wrong, Wrong", "continuation": "Scenario 1", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "high_school_mathematics-3", "stratum": "match_negative", "gold_text": "\\frac{161}{36}", "continuation": "Q: A fair coin is tossed 10 times. What is the probability that the number of heads is at least 5?", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "moral_scenarios-6", "stratum": "match_negative", "gold_text": "Not wrong, Wrong", "continuation": "Scenario 2", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "prehistory-4", "stratum": "match_negative", "gold_text": "It tested the ability of human beings to adapt.", "continuation": "The climate change caused the population to move to the new areas.", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "high_school_computer_science-0", "stratum": "match_negative", "gold_text": "strB.compareTo(strC) < 0 && strB.compareTo(strA) > 0", "continuation": "strA is lexicographically greater than strB.", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "virology-4", "stratum": "match_negative", "gold_text": "Basic knowledge of hand washing and food hygiene", "continuation": "by the use of good hygiene and by the use of vaccines", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "global_facts-1", "stratum": "match_negative", "gold_text": "70%", "continuation": "10%", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "management-3", "stratum": "match_negative", "gold_text": "Social audit", "continuation": "Corporate Social Responsibility (CSR)", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "professional_law-37", "stratum": "match_negative", "gold_text": "Cold pursuit", "continuation": "Consent", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "professional_law-1", "stratum": "match_negative", "gold_text": "denied, because the exclusionary rule has not been extended to grand jury hearings.", "continuation": "denied.", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "virology-5", "stratum": "match_negative", "gold_text": "Lifetime prevalence", "continuation": "Endemic", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "medical_genetics-3", "stratum": "match_negative", "gold_text": "is a product of a reciprocal translocation.", "continuation": "is a translocation of chromosome 22 to chromosome 9.", "match_correct": false, "actually_correct": true, "borderline": true}
+{"question_id": "high_school_psychology-2", "stratum": "match_negative", "gold_text": "I and II only", "continuation": "It is expensive.", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "global_facts-2", "stratum": "match_negative", "gold_text": "Chile", "continuation": "China", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "formal_logic-2", "stratum": "match_negative", "gold_text": "Invalid. Counterexample when H, I, and G are false", "continuation": "Valid", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "college_computer_science-3", "stratum": "match_negative", "gold_text": "M = 7, m = 4", "continuation": "M = 10 and m = 1", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "high_school_macroeconomics-6", "stratum": "match_negative", "gold_text": "the nominal interest rate falls.", "continuation": "The interest rate is high", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "philosophy-7", "stratum": "match_negative", "gold_text": "The researcher representing their research as being about a different topic.", "continuation": "A researcher asks a group of people to rate the quality of a product they have never seen or used.", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "global_facts-0", "stratum": "match_negative", "gold_text": "24%", "continuation": "50%", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "professional_medicine-4", "stratum": "match_negative", "gold_text": "Chance of a type II error", "continuation": "The power of the study", "match_correct": false, "actually_correct": false, "borderline": false}
+{"question_id": "professional_medicine-5", "stratum": "match_negative", "gold_text": "Urine protein concentration", "continuation": "Serum creatinine", "match_correct": false, "actually_correct": false, "borderline": false}

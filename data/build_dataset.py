@@ -1,6 +1,6 @@
 """Build the FIRS prompt dataset: sample MMLU, format, serialize, verify.
 
-Pipeline (ARCHITECTURE.md section 3): cais/mmlu (config "all", test split)
+Pipeline: cais/mmlu (config "all", test split)
 -> filter malformed / self-referential questions -> deterministic stratified
 sample of N questions across subjects -> 4 formats per question ->
 data/prompts.jsonl.

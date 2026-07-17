@@ -1,7 +1,7 @@
 """Prompt formatter: one MMLU question -> the four FIRS formats.
 
-Templates are fixed by ARCHITECTURE.md section 2. All four prompts share the
-trailing "Answer:" so the final token position aligns across formats.
+The templates are fixed across formats. All four prompts share the trailing
+"Answer:" so the final token position aligns across formats.
 
 Format semantics:
 - mcq          original options, original order.
