@@ -1,0 +1,89 @@
+{
+  "n_questions": 500,
+  "prompt_geometry": {
+    "question_len": {
+      "pearson_r": 0.057,
+      "p_value": 0.20342761028012996,
+      "spearman_rho": 0.3311,
+      "r_squared": 0.0032
+    },
+    "option_len": {
+      "pearson_r": -0.2727,
+      "p_value": 5.64712100482883e-10,
+      "spearman_rho": -0.3432,
+      "r_squared": 0.0744
+    },
+    "option_fraction": {
+      "pearson_r": -0.5183,
+      "p_value": 1.0267981830274032e-35,
+      "spearman_rho": -0.5565,
+      "r_squared": 0.2686
+    }
+  },
+  "format_specificity": {
+    "mcq_correct": {
+      "pointbiserial_r": -0.1947,
+      "p_value": 1.1603343631868071e-05
+    },
+    "shuffle_correct": {
+      "pointbiserial_r": -0.2159,
+      "p_value": 1.0992799447088458e-06
+    },
+    "correct_on_oe": {
+      "pointbiserial_r": 0.0976,
+      "p_value": 0.029033233900688567
+    }
+  },
+  "option_content_sensitivity": {
+    "mean_firs_mcq_vs_oe": 0.5819,
+    "mean_firs_nota_oe_vs_nota": 0.5746,
+    "mean_firs_shuffle_mcq_vs_mcq": 0.9706,
+    "corr_firs_firs_nota": 0.98,
+    "template_gap": 0.3887,
+    "option_content_gap": -0.0074
+  },
+  "claim_conditioned_on_mcq_correct": [
+    {
+      "cut": "mcq_correct",
+      "n": 280,
+      "n_knower": 82,
+      "n_exploiter": 198,
+      "mean_firs_knower": 0.565,
+      "mean_firs_exploiter": 0.5687,
+      "pointbiserial_r": -0.0248,
+      "p_value": 0.6789623136025611,
+      "auc": 0.4855,
+      "claim_supported": false
+    },
+    {
+      "cut": "mcq_correct_attempted_oe",
+      "n": 280,
+      "n_knower": 82,
+      "n_exploiter": 198,
+      "mean_firs_knower": 0.565,
+      "mean_firs_exploiter": 0.5687,
+      "pointbiserial_r": -0.0248,
+      "p_value": 0.6789623136025611,
+      "auc": 0.4855,
+      "claim_supported": false
+    },
+    {
+      "cut": "mcq_correct_answerable",
+      "n": 175,
+      "n_knower": 54,
+      "n_exploiter": 121,
+      "mean_firs_knower": 0.5544,
+      "mean_firs_exploiter": 0.558,
+      "pointbiserial_r": -0.0318,
+      "p_value": 0.6761426463653629,
+      "auc": 0.4694,
+      "claim_supported": false
+    }
+  ],
+  "geometry_control": {
+    "n": 500,
+    "raw_r": 0.0976,
+    "partial_r_given_option_fraction": 0.1081,
+    "partial_r_given_question_len": 0.1049
+  }
+}

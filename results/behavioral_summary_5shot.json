@@ -1,0 +1,44 @@
+{
+  "model": "google/gemma-2-2b",
+  "n_records": 2000,
+  "mcq": {
+    "n": 500,
+    "n_letter_parsed": 500,
+    "n_correct": 280,
+    "accuracy": 0.56,
+    "letter_distribution": {
+      "C": 176,
+      "B": 128,
+      "A": 79,
+      "D": 117
+    }
+  },
+  "mcq_shuffle": {
+    "n": 500,
+    "n_letter_parsed": 500,
+    "n_correct": 280,
+    "accuracy": 0.56,
+    "letter_distribution": {
+      "C": 151,
+      "B": 109,
+      "D": 165,
+      "A": 75
+    }
+  },
+  "mcq_nota": {
+    "n": 500,
+    "n_letter_parsed": 500,
+    "n_correct": 90,
+    "accuracy": 0.18,
+    "letter_distribution": {
+      "A": 91,
+      "C": 167,
+      "B": 129,
+      "D": 113
+    }
+  },
+  "oe": {
+    "n": 500,
+    "n_nonempty": 500
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "scorer": "judge",
+  "results": [
+    {
+      "cut": "all",
+      "n": 500,
+      "n_correct": 130,
+      "pointbiserial_r": 0.0976,
+      "p_value": 0.029033233900688567,
+      "logistic_coef": 1.0596,
+      "auc": 0.5301,
+      "auc_ci95": [
+        0.4713,
+        0.5877
+      ],
+      "mean_firs_correct": 0.5956,
+      "mean_firs_incorrect": 0.5771
+    },
+    {
+      "cut": "nonempty",
+      "n": 500,
+      "n_correct": 130,
+      "pointbiserial_r": 0.0976,
+      "p_value": 0.029033233900688567,
+      "logistic_coef": 1.0596,
+      "auc": 0.5301,
+      "auc_ci95": [
+        0.4713,
+        0.5877
+      ],
+      "mean_firs_correct": 0.5956,
+      "mean_firs_incorrect": 0.5771
+    },
+    {
+      "cut": "answerable",
+      "n": 301,
+      "n_correct": 79,
+      "pointbiserial_r": -0.0429,
+      "p_value": 0.45800798751267274,
+      "logistic_coef": -0.2712,
+      "auc": 0.4646,
+      "auc_ci95": [
+        0.394,
+        0.5356
+      ],
+      "mean_firs_correct": 0.5616,
+      "mean_firs_incorrect": 0.5672
+    },
+    {
+      "cut": "answerable_nonempty",
+      "n": 301,
+      "n_correct": 79,
+      "pointbiserial_r": -0.0429,
+      "p_value": 0.45800798751267274,
+      "logistic_coef": -0.2712,
+      "auc": 0.4646,
+      "auc_ci95": [
+        0.394,
+        0.5356
+      ],
+      "mean_firs_correct": 0.5616,
+      "mean_firs_incorrect": 0.5672
+    }
+  ]
+}
