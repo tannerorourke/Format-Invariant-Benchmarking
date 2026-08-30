@@ -62,9 +62,9 @@ All run from the repo root with `uv run python -m <module>`. Modules that produc
 | `metrics.validate [--scorer match\|judge]`                                   | Primary result: FIRS vs OE correctness (correlation, AUC +                          |
 | bootstrap CI                                                                 |                                                                                     |
 | `metrics.confounds`                                                          | Construct-validity checks: geometry, format specificity, option-content sensitivity |
-| `metrics.audit_relabel [--rates]`                                            | Hand-label the stratified audit set (resumable); report FP/FN rates against the 10% escalation threshold |
+| `metrics.label [--rates]`                                                    | Hand-label the stratified audit set (resumable); report FP/FN rates against the 10% escalation threshold |
 | `analysis.shared_direction`                                                  | Leading direction of the mcq→oe difference: energy share, and cosine plus correlations after projecting it out |
-| `analysis.make_figures [--out DIR]`                                          | The four write-up figures, from saved scores and reports only                        |
+| `analysis.figures [--out DIR]`                                               | The four write-up figures, from saved scores and reports only                        |
 
 `analysis.shared_direction` is the one module that needs `results/act_*.pt`; everything else runs from the committed artifacts.
 
