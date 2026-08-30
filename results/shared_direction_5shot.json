@@ -1,0 +1,94 @@
+{
+  "n_questions": 500,
+  "window_layers": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "per_layer": [
+    {
+      "layer": 12,
+      "top_direction_energy_share": 0.6309,
+      "mean_direction_energy_share": 0.6301,
+      "mean_cos_before": 0.6357,
+      "mean_cos_after": 0.8504
+    },
+    {
+      "layer": 13,
+      "top_direction_energy_share": 0.5699,
+      "mean_direction_energy_share": 0.5692,
+      "mean_cos_before": 0.6782,
+      "mean_cos_after": 0.8503
+    },
+    {
+      "layer": 14,
+      "top_direction_energy_share": 0.6355,
+      "mean_direction_energy_share": 0.6349,
+      "mean_cos_before": 0.5649,
+      "mean_cos_after": 0.812
+    },
+    {
+      "layer": 15,
+      "top_direction_energy_share": 0.6109,
+      "mean_direction_energy_share": 0.6101,
+      "mean_cos_before": 0.6135,
+      "mean_cos_after": 0.8292
+    },
+    {
+      "layer": 16,
+      "top_direction_energy_share": 0.522,
+      "mean_direction_energy_share": 0.5214,
+      "mean_cos_before": 0.5972,
+      "mean_cos_after": 0.7891
+    },
+    {
+      "layer": 17,
+      "top_direction_energy_share": 0.5014,
+      "mean_direction_energy_share": 0.5008,
+      "mean_cos_before": 0.5531,
+      "mean_cos_after": 0.7472
+    },
+    {
+      "layer": 18,
+      "top_direction_energy_share": 0.5132,
+      "mean_direction_energy_share": 0.5128,
+      "mean_cos_before": 0.499,
+      "mean_cos_after": 0.7219
+    },
+    {
+      "layer": 19,
+      "top_direction_energy_share": 0.4699,
+      "mean_direction_energy_share": 0.4695,
+      "mean_cos_before": 0.5138,
+      "mean_cos_after": 0.7104
+    }
+  ],
+  "top_direction_energy_share_range": [
+    0.4699,
+    0.6355
+  ],
+  "mean_cos_before": 0.5819,
+  "mean_cos_after": 0.7888,
+  "corr_before_after": 0.7637,
+  "correlations_before": {
+    "mcq_correct": -0.1947,
+    "shuffle_correct": -0.2159,
+    "match_correct": 0.2934,
+    "correct_on_oe": 0.0976,
+    "option_fraction": -0.5183,
+    "question_len": 0.057
+  },
+  "correlations_after": {
+    "mcq_correct": -0.1935,
+    "shuffle_correct": -0.2117,
+    "match_correct": 0.1573,
+    "correct_on_oe": 0.0029,
+    "option_fraction": -0.3307,
+    "question_len": 0.0768
+  }
+}
